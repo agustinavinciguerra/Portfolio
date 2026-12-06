@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agustina Vinciguerra | Game Dev & 3D Animation</title>
+    <!-- FAVICON -->
+    <link rel="icon" type="image/png" href="favicon/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="favicon/favicon.svg" />
+    <link rel="shortcut icon" href="favicon/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-title" content="MyWebSite" />
+    <link rel="manifest" href="favicon/site.webmanifest" />
+    <!-- CSS -->
+    <link rel="stylesheet" href="./css/main.css">
+    <link rel="stylesheet" href="./css/modal.css">
+    <link rel="stylesheet" href="./css/games.css">
+    <!-- FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+    <meta name="description" content="Portfolio de Agustina Vinciguerra. Desarrollo de videojuegos, animación 3D y docencia.">
+    <link rel="stylesheet" href="css/redesign.css">
+    <link rel="stylesheet" href="css/panels.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <a class="identity" href="#inicio">AGUSTINA VINCIGUERRA <span>// GAME DEV & 3D ANIMATOR</span></a>
+        <nav class="nav" aria-label="Navegación principal">
+            <a href="#sobre-mi" data-translate="nav.about">Sobre mí</a>
+            <a class="nav-featured" href="#proyectos" data-translate="nav.projects">Proyectos</a>
+            <a href="#docencia" data-translate="visual.teaching">Docencia</a>
+            <a href="#contacto" data-translate="nav.contact">Contacto</a>
+            <div class="language-selector"><button class="lang-btn active" onclick="translator.changeLanguage('es')" aria-label="Español">ES</button><button class="lang-btn" onclick="translator.changeLanguage('en')" aria-label="English">EN</button></div>
+        </nav>
+    </header>
+    <section class="intro-hero" id="inicio" aria-labelledby="hero-title">
+        <div class="pixel pixel-one" aria-hidden="true"></div><div class="pixel pixel-two" aria-hidden="true"></div>
+        <div class="hero-copy">
+            <h1 id="hero-title" data-translate="visual.title">Game Dev & Animación 3D</h1>
+            <p data-translate="visual.intro">Creo experiencias interactivas que combinan tecnología, narrativa y expresión artística.</p>
+            <div class="hero-actions"><a class="button primary" href="#proyectos"><span data-translate="visual.view">Ver proyectos</span> ↗</a><a class="button outline" href="#sobre-mi" data-translate="nav.about">Sobre mí</a></div>
+        </div>
+        <div class="hero-art"><div class="burst" aria-hidden="true"></div><img src="imgs/character.png" alt="Ilustración de Agustina con campera violeta y anteojos de sol" fetchpriority="high"></div>
+        <nav class="category-bar" role="tablist" aria-label="Áreas del portfolio">
+<button type="button" class="selected" id="tab-pc" role="tab" aria-controls="panel-pc" aria-selected="true" data-category="pc"><span aria-hidden="true">♧</span><span data-translate="visual.games">Juegos PC</span></button>
+<button type="button" id="tab-mobile" role="tab" aria-controls="panel-mobile" aria-selected="false" tabindex="-1" data-category="mobile"><span aria-hidden="true">▯</span><span data-translate="visual.mobile">Juegos móviles</span></button>
+<button type="button" id="tab-animation" role="tab" aria-controls="panel-animation" aria-selected="false" tabindex="-1" data-category="animation"><span aria-hidden="true">◇</span><span data-translate="visual.animation">Animación 3D</span></button>
+<button type="button" id="tab-teaching" role="tab" aria-controls="panel-teaching" aria-selected="false" tabindex="-1" data-category="teaching"><span aria-hidden="true">♧</span><span data-translate="visual.teaching">Docencia</span></button>
+</nav>
+    </section>
+    
+<section class="portfolio-panel" id="proyectos" aria-label="Proyectos y docencia">
+<div class="category-content" id="panel-mobile" role="tabpanel" aria-labelledby="tab-mobile" hidden><section class="mobile-projects" id="moviles" aria-labelledby="mobile-title">
+        <div class="section-heading"><span class="phone-icon" aria-hidden="true"></span><div><h2 id="mobile-title" data-translate="visual.mobile">Juegos móviles</h2><p data-translate="visual.mobileIntro">Proyectos diseñados y desarrollados para dispositivos móviles, desde juegos casuales hasta experiencias interactivas.</p></div></div>
+        <div class="project-carousel"><div class="mobile-track" id="mobile-track">
+        <button type="button" class="mobile-card gatastrofe-card" onclick="openGameProject('project10')"><img class="gatastrofe-icon" src="imgs/GAT/logo.png" alt="" loading="lazy"><span class="card-copy"><span class="mobile-game-title" data-translate="game_projects.project10.title">Gatastrofe</span><span class="mobile-game-summary" data-translate="game_projects.project10.summary">Un endless stacker de gatos para iOS y Android, hecho para aprender más sobre desarrollo móvil.</span><span class="card-tags"><span>iOS</span><span>Android</span><span>Firebase</span></span></span></button><article class="mobile-card"><div class="project-art bridge" aria-hidden="true"><span>橋</span></div><div class="card-copy"><h3>Puente</h3><p data-translate="visual.placeholder">Más detalles del proyecto, próximamente.</p><div class="card-tags"><span>AR</span><span data-translate="visual.soon">Próximamente</span></div></div></article><article class="mobile-card"><div class="project-art stitches" aria-hidden="true"><span>✕</span></div><div class="card-copy"><h3>In Stitches</h3><p data-translate="visual.placeholder">Más detalles del proyecto, próximamente.</p><div class="card-tags"><span>Puzzle</span><span data-translate="visual.soon">Próximamente</span></div></div></article><article class="mobile-card"><div class="project-art kick" aria-hidden="true"><span>ϟ</span></div><div class="card-copy"><h3>KICKBACK!</h3><p data-translate="visual.placeholder">Más detalles del proyecto, próximamente.</p><div class="card-tags"><span>Party</span><span data-translate="visual.soon">Próximamente</span></div></div></article>
+        <button type="button" class="game" onclick="openGameProject('project5')">
+                        <img src="imgs/MEMO/logo.png" alt="Proyecto 5">
+                        <span class="pc-card-copy"><span class="pc-card-title" data-translate="game_projects.project5.title"></span><span class="pc-tags" data-translate="game_projects.project5.tags"></span></span>
+                    </button>
+<button type="button" class="game" onclick="openGameProject('project3')">
+                        <img src="imgs/RAT/logo.png" alt="Proyecto 3">
+                        <span class="pc-card-copy"><span class="pc-card-title" data-translate="game_projects.project3.title"></span><span class="pc-tags" data-translate="game_projects.project3.tags"></span></span>
+                    </button></div></div>
+        <p class="project-note" data-translate="visual.note">Vista previa · Imágenes y descripciones provisionales</p>
+    </section></div>
+<div class="category-content" id="panel-pc" role="tabpanel" aria-labelledby="tab-pc"><div class="game-projects-container" id="juegos">
+            <h2 id="pc-title" data-translate="visual.games">Juegos PC</h2><p class="category-description" data-translate="visual.pcIntro">Videojuegos y experiencias interactivas: programación, mundos y mecánicas que invitan a jugar.</p>
+            <div>
+                <section class="game-projects" id="gameProjectsSlider">
+                    <!-- PROYECTOS NUEVOS AGREGAR ARRIBA -->
+                    <button type="button" class="game" onclick="openGameProject('project9')">
+                        <img src="imgs/DTCTV/logo.png" alt="Proyecto 9">
+                        <span class="pc-card-copy"><span class="pc-card-title" data-translate="game_projects.project9.title"></span><span class="pc-tags" data-translate="game_projects.project9.tags"></span></span>
+                    </button>
+
+                    <button type="button" class="game" onclick="openGameProject('project8')">
+                        <img src="imgs/FARM/logo.png" alt="Proyecto 8">
+                        <span class="pc-card-copy"><span class="pc-card-title" data-translate="game_projects.project8.title"></span><span class="pc-tags" data-translate="game_projects.project8.tags"></span></span>
+                    </button>
+
+                    <button type="button" class="game" onclick="openGameProject('project7')">
+                        <img src="imgs/ACOL/logo.png" alt="Proyecto 7">
+                        <span class="pc-card-copy"><span class="pc-card-title" data-translate="game_projects.project7.title"></span><span class="pc-tags" data-translate="game_projects.project7.tags"></span></span>
+                    </button>
+
+                    <button type="button" class="game" onclick="openGameProject('project6')">
+                        <img src="imgs/WAD/logo.png" alt="Proyecto 6">
+                        <span class="pc-card-copy"><span class="pc-card-title" data-translate="game_projects.project6.title"></span><span class="pc-tags" data-translate="game_projects.project6.tags"></span></span>
+                    </button>
+
+                    
+
+                    <button type="button" class="game" onclick="openGameProject('project4')">
+                        <img src="imgs/NUM/logo.png" alt="Proyecto 4">
+                        <span class="pc-card-copy"><span class="pc-card-title" data-translate="game_projects.project4.title"></span><span class="pc-tags" data-translate="game_projects.project4.tags"></span></span>
+                    </button>
+
+                    
+
+                    <button type="button" class="game" onclick="openGameProject('project2')">
+                        <img src="imgs/HAIN/logo.png" alt="Proyecto 2">
+                        <span class="pc-card-copy"><span class="pc-card-title" data-translate="game_projects.project2.title"></span><span class="pc-tags" data-translate="game_projects.project2.tags"></span></span>
+                    </button>
+
+                    <button type="button" class="game" onclick="openGameProject('project1')">
+                        <img src="imgs/FEF/logo.png" alt="Proyecto 1">
+                        <span class="pc-card-copy"><span class="pc-card-title" data-translate="game_projects.project1.title"></span><span class="pc-tags" data-translate="game_projects.project1.tags"></span></span>
+                    </button>
+                </section>
+                <div class="nav-pj">
+                    <button aria-label="Juegos anteriores" class="slider-nav prev" onclick="slideGameProjects('prev')"></button>
+                    <button aria-label="Juegos siguientes" class="slider-nav next" onclick="slideGameProjects('next')"></button>
+                </div>
+            </div>
+        </div></div>
+<div class="category-content" id="panel-animation" role="tabpanel" aria-labelledby="tab-animation" hidden><div  class="animation-projects-container" id="animacion">
+            <h2 id="animation-title" data-translate="visual.animation">Animación 3D</h2><p class="category-description" data-translate="visual.animationIntro">Personajes en movimiento, historias y expresión. Una selección de mi trabajo en animación 3D.</p>
+            <div class="animation-projects" id="animationProjectsSlider">
+                <video controls playsinline preload="none" poster="imgs/Maya Bony.png">
+                    <source src="vds/DEMOREEL.mp4" type="video/mp4">
+                </video>
+            </div>
+        </div></div>
+<div class="category-content" id="panel-teaching" role="tabpanel" aria-labelledby="tab-teaching" hidden><section class="teaching-section" id="docencia"><div class="section-kicker">// <span data-translate="visual.share">Compartir lo que sé</span></div><h2 data-translate="visual.teaching">Docencia</h2><p class="category-description" data-translate="visual.teachingIntro">Compartir herramientas, acompañar procesos y transformar ideas en nuevas habilidades para el mundo 3D.</p><div class="teaching-grid"><article><span class="teaching-date">2023</span><h3 data-translate="visual.course1">Animación 3D</h3><h4>Universidad Nacional de Rafaela</h4><p data-translate="visual.course1Description">Cátedra de la Licenciatura en Producción de Videojuegos y Entretenimiento Digital.</p></article><article><span class="teaching-date" data-translate="visual.date2">2024 — Actualidad</span><h3 data-translate="visual.course2">Diseño multimedia en Blender para principiantes</h3><h4>Universidad Tecnológica Nacional</h4><p data-translate="visual.course2Description">Formación en Blender para quienes dan sus primeros pasos en el mundo 3D.</p></article></div></section></div>
+</section>
+    <main>
+        <div class = "sobre-mi" id="sobre-mi">
+            <section class="sm-contenedor">
+                <img src="imgs/AboutMeTitle.png" alt="About Me">
+                <img src="imgs/Deco/boom.svg" alt="boom">
+                <div data-translate="about.description" class="description"></div>
+                <section class="tags" data-translate="about.tags"></section>
+            </section>
+        </div>
+
+
+        <div class="especializaciones" id="desarrollo">
+            <h2 data-translate="specializations.title"></h2>
+            <section class="specializations">
+                <section class="box">
+                    <img src="imgs/unity.png" alt="Unity">
+                    <h3 data-translate="specializations.unity.title"></h3>
+                    <p data-translate="specializations.unity.description"></p>
+                </section>
+
+                <section class="box">
+                    <img src="imgs/animation.png" alt="Anim3D">
+                    <h3 data-translate="specializations.animation.title"></h3>
+                    <p data-translate="specializations.animation.description"></p>
+                </section>
+            </section>
+        </div>
+
+        <div class="project-highlights">
+            <h2 data-translate="featured_projects.title"></h2>
+            <section>
+                <section class="project">
+                    <div class="project-img">
+                        <img src="imgs/FARM/game1.png" alt="Proyecto 1">
+                        <video muted loop preload="metadata">
+                            <source src="vds/FARM_REEL.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="project-info">
+                        <h3 data-translate="featured_projects.project1.title"></h3>
+                        <p data-translate="featured_projects.project1.description"></p>
+                    </div>
+                </section>
+                
+                <section class="project">
+                    <div class="project-img">
+                        <img src="imgs/Maya Bony.png" alt="Proyecto 2">
+                        <video muted loop preload="metadata">
+                            <source src="vds/ANIM_REEL.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="project-info">
+                        <h3 data-translate="featured_projects.project2.title"></h3>
+                        <p data-translate="featured_projects.project2.description"></p>
+                    </div>
+                </section>
+
+                <section class="project">
+                    <div class="project-img">
+                        <img src="imgs/ACOL/game1.png" alt="Proyecto 3">
+                        <video muted loop preload="metadata">
+                            <source src="vds/ACOL_REEL.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="project-info">
+                        <h3 data-translate="featured_projects.project3.title"></h3>
+                        <p data-translate="featured_projects.project3.description"></p>
+                    </div>
+                </section>
+            </section>
+        </div>
+
+        
+
+        
+
+        <div class="blogs">
+            <img src="imgs/Deco/b_boom.svg" alt="Hero Image">
+            <h2 data-translate="blog.title"></h2>
+            <div>
+                <section class="blog-posts" id="blogPostsSlider">
+                    <section class="blog">
+                        <section class="blog-entry">
+                            <p class="fecha" data-translate="blog.entries.entry2.fecha"></p>
+                            <h3 data-translate="blog.entries.entry2.title"></h3>
+                            <p data-translate="blog.entries.entry2.excerpt"></p>
+                        </section>
+                        <button class="boton-blog" onclick="openBlog('blog2')">
+                            <span data-translate="blog.readMore"></span>
+                        </button>
+                    </section>
+
+                    <section class="blog">
+                        <section class="blog-entry">
+                            <p class="fecha" data-translate="blog.entries.entry1.fecha"></p>
+                            <h3 data-translate="blog.entries.entry1.title"></h3>
+                            <p data-translate="blog.entries.entry1.excerpt"></p>
+                        </section>
+                        <button class="boton-blog" onclick="openBlog('blog1')">
+                            <span data-translate="blog.readMore"></span>
+                        </button>
+                    </section>
+                </section>
+                
+                <div class="blog-navigation">
+                    <button class="slider-nav prev" onclick="slideBlogPosts('prev')"></button>
+                    <button class="slider-nav next" onclick="slideBlogPosts('next')"></button>
+                </div>
+            </div>
+        </div>
+
+
+
+        <div class="contact" id="contacto">
+            <h2 data-translate="contact.title"></h2>
+            <p data-translate="contact.description"></p>
+            <section class="contact-container">                
+                <section class="contact-item">
+                    <a class="contact-btn" href="mailto:agustinavinciguerra@gmail.com">E-mail</a>
+                </section>
+
+                <section class="contact-item">
+                    <a class="contact-btn" href="https://www.linkedin.com/in/agustina-vinciguerra" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                </section>
+            </section>
+        </div>
+    </main>
+
+    <!-- <footer class = "footer-container">
+        <p class="footer-copy" data-translate="footer.copyright">&copy; 2025 Agustina Vinciguerra. Todos los derechos reservados.</p>
+    </footer> !-->
+
+    <script src="js/translations.js"></script>
+    <script src="js/manager.js"></script>
+    <script src="js/visuals.js"></script>
+</body>
+</html>

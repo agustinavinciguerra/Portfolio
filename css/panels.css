@@ -1,0 +1,91 @@
+/* A shared height keeps the following sections still when switching tabs. */
+.pixel{filter:none}.hero-copy p{margin-top:28px}
+.category-bar button{display:flex;align-items:center;justify-content:center;gap:16px;flex:1;border:2px solid #9b7ca9;background:#ffffff0b;border-radius:18px;padding:9px 12px;color:white;font:600 19px var(--font-headers);cursor:pointer;white-space:nowrap;transition:background .18s,color .18s,border-color .18s}.category-bar button>span:first-child{font-size:30px;line-height:1}.category-bar button:hover{border-color:var(--primary-color)}
+.portfolio-panel{height:680px;background:radial-gradient(ellipse at 40% 0,#dfb7f5,transparent 65%),linear-gradient(120deg,#d5a4f4,#c38af0);position:relative;overflow:hidden}
+.category-content{height:100%;overflow:auto;scrollbar-gutter:stable;overscroll-behavior-y:contain;padding:40px 7.2%;color:var(--ink)}.category-content[hidden]{display:none!important}
+.portfolio-panel .mobile-projects,.portfolio-panel .game-projects-container,.portfolio-panel .animation-projects-container,.portfolio-panel .teaching-section{background:transparent;margin:0;padding:0;width:100%;overflow:visible}
+.portfolio-panel h2{position:static;padding:0;color:var(--ink);font-size:42px;font-weight:800;line-height:1.1;letter-spacing:-1px;margin:0 0 26px}.portfolio-panel .section-heading h2{margin:0 0 8px}.portfolio-panel .section-heading{margin-bottom:38px}.portfolio-panel .mobile-card{min-height:210px}.portfolio-panel .project-note{margin-top:28px}
+.portfolio-panel .game-projects{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;overflow:visible;max-width:none}.portfolio-panel .game{display:flex;align-items:center;gap:18px;width:100%;min-width:0;max-width:none;height:145px;min-height:0;padding:12px;background:#faf3ffe8;border:1px solid #fff9;border-radius:22px;box-shadow:none;cursor:pointer;text-align:left;font:inherit}.portfolio-panel .game:hover{background:#fff;transform:translateY(-3px);box-shadow:0 8px 20px #5b287f22}.portfolio-panel .game img{width:112px;height:112px;flex-shrink:0;object-fit:cover;border-radius:17px}.portfolio-panel .game h3{font-size:19px;line-height:1.2;margin:0;text-align:left;color:var(--ink);overflow-wrap:anywhere}.portfolio-panel .nav-pj{display:none}
+.portfolio-panel .animation-projects{margin:0 auto;max-width:840px;width:100%;height:auto;display:block}.portfolio-panel .animation-projects video{width:100%;height:auto;max-height:490px;aspect-ratio:16/9;display:block;object-fit:contain;border-radius:22px;background:#160e1d}.portfolio-panel .teaching-grid{margin-top:24px}.portfolio-panel .teaching-grid article{padding:32px}.portfolio-panel .teaching-grid h3{font-size:28px;line-height:1.2}
+@media(min-width:1600px){.portfolio-panel{height:720px}.portfolio-panel .game{height:160px}.portfolio-panel .game img{width:130px;height:130px}}
+@media(max-width:1200px){.category-bar button{font-size:16px;gap:10px}.portfolio-panel .game{gap:12px}.portfolio-panel .game img{width:90px;height:100px}.portfolio-panel .game h3{font-size:17px}}
+@media(max-width:800px){.category-bar button{flex:0 0 auto;font-size:14px;padding:9px 12px;border-radius:12px;gap:8px}.category-bar button>span:first-child{font-size:23px}.portfolio-panel{height:800px}.category-content{padding:30px 6%}.portfolio-panel h2{font-size:32px}.portfolio-panel .game-projects{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.portfolio-panel .game{height:124px;gap:10px;padding:9px;border-radius:17px}.portfolio-panel .game img{width:70px;height:90px;border-radius:12px}.portfolio-panel .game h3{font-size:15px}.portfolio-panel .teaching-grid{gap:16px}.portfolio-panel .teaching-grid article{padding:22px}.portfolio-panel .teaching-grid h3{font-size:23px;margin:16px 0 10px}.portfolio-panel .teaching-grid h4{font-size:15px}.portfolio-panel .teaching-grid p{font-size:14px}.portfolio-panel .section-heading{margin-bottom:28px}}
+@media(max-width:440px){.portfolio-panel .game{gap:8px}.portfolio-panel .game img{width:50px;height:76px}.portfolio-panel .game h3{font-size:13px}}
+@media(prefers-reduced-motion:reduce){.category-bar button{transition:none}}
+
+/* Larger cards, with the same canvas for every category. */
+.portfolio-panel{height:900px}.category-content{overscroll-behavior-y:auto;scrollbar-width:thin;scrollbar-color:#805294 #e0bef4}
+.portfolio-panel h2{margin-bottom:10px}.category-description{font:18px/1.5 var(--font-headers);max-width:850px;margin:0 0 30px;color:var(--ink)}
+.portfolio-panel .game{height:220px;padding:18px;gap:18px;border:2px solid #ffffff88;position:relative}
+.portfolio-panel .game img{width:124px;height:150px;transition:transform .3s cubic-bezier(.2,.8,.2,1)}
+.pc-card-copy{display:flex;flex-direction:column;gap:18px;min-width:0}.pc-card-title{font-weight:800;font-size:21px;line-height:1.2;overflow-wrap:anywhere}
+.pc-tags{display:flex;flex-wrap:wrap;gap:6px}.pc-tags .tag{display:inline-block;font:600 11px/1.3 var(--font-headers);background:#dfc3f4;color:#392147;border-radius:20px;padding:5px 8px;overflow-wrap:anywhere;max-width:100%;transition:background .2s,transform .2s}
+.portfolio-panel .mobile-card{min-height:260px}.portfolio-panel .project-art{align-self:stretch;aspect-ratio:auto}.portfolio-panel .card-copy h3{font-size:25px}
+:is(a,button,.mobile-card,.teaching-grid article,.box,.project,.blog,.tag){transition:transform .22s cubic-bezier(.2,.8,.2,1),box-shadow .22s,border-color .22s,background-color .22s,color .22s}
+:is(a,button):active{transform:translateY(2px) scale(.97)}
+.category-bar button:active,.portfolio-panel .game:active{transform:scale(.97)}
+@media(hover:hover) and (pointer:fine){
+ .portfolio-panel .game:hover{transform:translateY(-6px);border-color:#9460b7;box-shadow:0 14px 25px #57247426}
+ .portfolio-panel .game:hover img{transform:rotate(-2deg) scale(1.035)}
+ .portfolio-panel .game:hover .pc-tags .tag{background:#ddf96a}
+ .mobile-card:hover,.teaching-grid article:hover,.box:hover,.blog:hover{transform:translateY(-5px);box-shadow:0 12px 24px #35144222}
+ .mobile-card:hover .project-art span{transform:rotate(3deg) scale(1.09)}
+ .project-art span{transition:transform .3s cubic-bezier(.2,.8,.2,1)}
+ .category-bar button:hover{transform:translateY(-3px);box-shadow:0 5px 0 #110b1966;background:#614573}.category-bar button.selected:hover{background:#edff50}
+ .button:hover,.contact-btn:hover,.boton-blog:hover{box-shadow:0 7px 0 #10081844;transform:translateY(-4px)}
+ .tag:hover{transform:translateY(-2px)}
+}
+button:focus-visible,a:focus-visible{outline:3px solid #682c93;outline-offset:4px}
+@media(min-width:1600px){.portfolio-panel .game{height:230px}.portfolio-panel .game img{width:145px;height:170px}}
+@media(max-width:1200px){.portfolio-panel .game-projects{grid-template-columns:repeat(2,minmax(0,1fr))}.portfolio-panel .game{height:205px}.portfolio-panel .game img{width:115px;height:145px}.pc-card-title{font-size:20px}}
+@media(max-width:800px){.portfolio-panel{height:850px}.category-description{font-size:16px;margin-bottom:24px}.portfolio-panel .game-projects{grid-template-columns:1fr;gap:14px}.portfolio-panel .game{height:190px;padding:16px;gap:18px}.portfolio-panel .game img{width:110px;height:140px}.pc-card-title{font-size:21px}.pc-tags .tag{font-size:11px}.portfolio-panel .mobile-card{min-height:250px}.portfolio-panel .card-copy h3{font-size:23px}}
+@media(max-width:360px){.portfolio-panel .game img{width:85px;height:120px}.pc-card-title{font-size:18px}.pc-tags .tag{font-size:10px;padding:4px 6px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important}.portfolio-panel .game:hover,.portfolio-panel .game:hover img,.mobile-card:hover,.teaching-grid article:hover,.box:hover,.blog:hover,.mobile-card:hover .project-art span{transform:none}}
+
+/* Let the document own vertical scrolling instead of nesting a scroller. */
+.portfolio-panel{height:auto;min-height:0;overflow:visible}
+.category-content{height:auto;overflow:visible;scrollbar-gutter:auto;overscroll-behavior:auto}
+.portfolio-panel .mobile-track{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;overflow:visible;scroll-snap-type:none;padding:6px 0}
+.portfolio-panel .mobile-card{min-width:0;min-height:250px;width:100%;height:auto}
+.portfolio-panel .mobile-track>.game{height:250px}
+.contact .contact-btn{display:inline-flex;align-items:center;justify-content:center;background:#e5ff00;color:#15101b;border:2px solid #e5ff00;padding:15px 30px;font:700 20px var(--font-headers);text-decoration:none;border-radius:14px;min-width:150px}
+.contact .contact-btn:hover{background:#efff62;border-color:#efff62;color:#15101b;box-shadow:0 6px 0 #b3c700}
+:root{--game-modal-width:76rem;--game-modal-height:92dvh}
+.game-modal-container{width:var(--game-modal-width);max-width:calc(100vw - 48px);height:var(--game-modal-height);max-height:var(--game-modal-height);min-width:0;min-height:0;border-radius:24px;box-shadow:0 24px 90px #0008}
+.game-modal-content{overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain}
+.game-modal-description{font-size:17px;line-height:1.65}
+@media(max-width:1200px){.portfolio-panel .mobile-track{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:800px){.portfolio-panel .mobile-track{grid-template-columns:1fr}.portfolio-panel .mobile-card,.portfolio-panel .mobile-track>.game{min-height:220px;height:auto}.game-modal-container{max-width:calc(100vw - 20px);height:94dvh;max-height:94dvh;border-radius:18px}.game-modal-description{font-size:15px}.contact .contact-btn{width:100%}}
+
+.hero-copy h1{font-family:var(--font-headers);font-style:normal;font-weight:700;text-transform:uppercase;letter-spacing:-2px;line-height:1.02}
+main .sobre-mi{background:#e3c9f4;color:var(--ink)}
+main .sobre-mi p{color:#201328}
+.sm-contenedor>img:first-child{display:block;width:min(100%,480px);max-width:100%;height:auto;object-fit:contain;margin:0 0 38px}
+main .blogs{background:#382047}
+.blogs>img{opacity:.16;filter:brightness(.6);pointer-events:none}
+.blogs>h2{color:#faf6ff}
+@media(max-width:800px){.hero-copy h1{letter-spacing:-1.5px}.sm-contenedor>img:first-child{width:min(100%,360px);margin-bottom:28px}}
+
+/* Original About Me composition. */
+main .sobre-mi{background:#0e0e0e;padding:6% 7.6%;color:#0e0e0e;overflow:hidden}
+.sobre-mi .sm-contenedor{background:#ececec;position:relative;width:100%;max-width:none;margin:0;isolation:isolate}
+.sobre-mi .sm-contenedor>img:first-child{display:block;width:100%;max-width:none;height:auto;object-fit:contain;margin:0 0 3rem}
+.sobre-mi .sm-contenedor>img:nth-child(2){display:block;position:absolute;width:80%;max-width:900px;height:auto;right:-10%;bottom:-11rem;z-index:1;margin:0;pointer-events:none}
+.sobre-mi .sm-contenedor .description{position:relative;z-index:2;margin:0 11%;padding:0;font-size:clamp(16px,1.1vw,24px);line-height:1.5}
+main .sobre-mi .description p{color:#0e0e0e;font-family:Inter,Arial,sans-serif;font-size:inherit;line-height:1.5;margin:0 0 1.8em;padding:0}
+.sobre-mi .sm-contenedor .tags{position:relative;z-index:2;display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px;margin:3rem 11% 0;padding-bottom:4rem}
+.sobre-mi .tags .tag{border-radius:0;font-size:clamp(14px,1.1vw,20px);padding:1rem 1.5rem;font-weight:800}
+.sobre-mi .tags .tag:nth-child(1){background:#c1aae2;color:#0e0e0e}.sobre-mi .tags .tag:nth-child(2),.sobre-mi .tags .tag:nth-child(6){background:#6fc5f5;color:#0e0e0e}.sobre-mi .tags .tag:nth-child(3){background:#f45b4a;color:#ececec}.sobre-mi .tags .tag:nth-child(4){background:#cede01;color:#0e0e0e}.sobre-mi .tags .tag:nth-child(5){background:#0e0e0e;color:#ececec}
+@media(max-width:800px){main .sobre-mi{padding:40px 6%}.sobre-mi .sm-contenedor>img:first-child{margin-bottom:28px}.sobre-mi .sm-contenedor>img:nth-child(2){width:100%;right:-30%;bottom:-5rem;opacity:.7}.sobre-mi .sm-contenedor .description{margin:0 7%;font-size:16px}.sobre-mi .sm-contenedor .tags{margin:24px 7% 0;padding-bottom:30px;gap:10px;justify-content:flex-start}.sobre-mi .tags .tag{padding:10px 12px;font-size:13px}}
+
+.gatastrofe-card{font:inherit;color:var(--ink);text-align:left;cursor:pointer;align-items:center;gap:16px}
+.gatastrofe-icon{width:42%;height:auto;aspect-ratio:1;object-fit:contain;border-radius:22px;flex-shrink:0;transition:transform .25s}
+.mobile-game-title{display:block;font-size:25px;font-weight:800;line-height:1.1;margin-bottom:12px}
+.mobile-game-summary{display:block;font-size:14px;line-height:1.45;margin-bottom:18px}
+.gatastrofe-card .card-tags{margin-top:0}
+.game-modal-description{white-space:pre-line}
+.portrait-game .gallery-slider{height:min(58dvh,600px);background:#22162b}
+.portrait-game .gallery-image{height:100%!important;width:100%!important;max-height:100%;aspect-ratio:auto;object-fit:contain}
+.portrait-game .gallery-preview-row{padding:14px 0}
+@media(hover:hover) and (pointer:fine){.gatastrofe-card:hover .gatastrofe-icon{transform:rotate(-3deg) scale(1.04)}}
+@media(prefers-reduced-motion:reduce){.gatastrofe-card:hover .gatastrofe-icon{transform:none}}
