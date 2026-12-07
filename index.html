@@ -22,12 +22,13 @@
     <meta name="description" content="Portfolio de Agustina Vinciguerra. Desarrollo de videojuegos, animación 3D y docencia.">
     <link rel="stylesheet" href="css/redesign.css">
     <link rel="stylesheet" href="css/panels.css">
+    <link rel="stylesheet" href="css/featured.css">
 </head>
 
 <body>
 
     <header class="header">
-        <a class="identity" href="#inicio">AGUSTINA VINCIGUERRA <span>// GAME DEV & 3D ANIMATOR</span></a>
+        <a class="identity" href="#inicio">AGUSTINA VINCIGUERRA <span>// GAME DEVELOPER</span></a>
         <nav class="nav" aria-label="Navegación principal">
             <a href="#sobre-mi" data-translate="nav.about">Sobre mí</a>
             <a class="nav-featured" href="#proyectos" data-translate="nav.projects">Proyectos</a>
@@ -40,6 +41,7 @@
         <div class="pixel pixel-one" aria-hidden="true"></div><div class="pixel pixel-two" aria-hidden="true"></div>
         <div class="hero-copy">
             <h1 id="hero-title" data-translate="visual.title">Game Dev & Animación 3D</h1>
+            <p class="hero-focus" data-translate="visual.focus">Unity · Unreal Engine · UI y gameplay</p>
             <p data-translate="visual.intro">Creo experiencias interactivas que combinan tecnología, narrativa y expresión artística.</p>
             <div class="hero-actions"><a class="button primary" href="#proyectos"><span data-translate="visual.view">Ver proyectos</span> ↗</a><a class="button outline" href="#sobre-mi" data-translate="nav.about">Sobre mí</a></div>
         </div>
@@ -164,10 +166,10 @@
             <h2 data-translate="featured_projects.title"></h2>
             <section>
                 <section class="project">
-                    <div class="project-img">
-                        <img src="imgs/FARM/game1.png" alt="Proyecto 1">
-                        <video muted loop preload="metadata">
-                            <source src="vds/FARM_REEL.mp4" type="video/mp4">
+                    <div class="project-img featured-mfw">
+                        <img src="imgs/MFW/featured-cover.png" alt="Magic Fruit World">
+                        <video muted loop playsinline preload="metadata">
+                            <source src="vds/MFW/featured.mp4" type="video/mp4">
                         </video>
                     </div>
                     <div class="project-info">
@@ -177,10 +179,10 @@
                 </section>
                 
                 <section class="project">
-                    <div class="project-img">
-                        <img src="imgs/Maya Bony.png" alt="Proyecto 2">
-                        <video muted loop preload="metadata">
-                            <source src="vds/ANIM_REEL.mp4" type="video/mp4">
+                    <div class="project-img featured-farm">
+                        <img src="imgs/FARM/game1.png" alt="Day on the Farm">
+                        <video muted loop playsinline preload="metadata">
+                            <source src="vds/FARM_REEL.mp4" type="video/mp4">
                         </video>
                     </div>
                     <div class="project-info">
@@ -190,10 +192,10 @@
                 </section>
 
                 <section class="project">
-                    <div class="project-img">
-                        <img src="imgs/ACOL/game1.png" alt="Proyecto 3">
-                        <video muted loop preload="metadata">
-                            <source src="vds/ACOL_REEL.mp4" type="video/mp4">
+                    <div class="project-img featured-stitches">
+                        <img src="imgs/INST/Main.png" alt="In Stitches!">
+                        <video muted loop playsinline preload="metadata">
+                            <source src="vds/INST/featured.mp4" type="video/mp4">
                         </video>
                     </div>
                     <div class="project-info">
@@ -203,10 +205,6 @@
                 </section>
             </section>
         </div>
-
-        
-
-        
 
         <div class="blogs">
             <img src="imgs/Deco/b_boom.svg" alt="Hero Image">

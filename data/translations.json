@@ -12,7 +12,7 @@
     "about": {
       "title": "Sobre mí",
       "name": "Agustina Vinciguerra",
-      "description": "Mi nombre es Agustina Vinciguerra, soy desarrolladora de videojuegos y animadora 3D. Mi pasión es combinar la precisión técnica con la expresión artística para crear experiencias interactivas inmersivas y atrapantes. Con formación en programación, animación y medios emergentes, disfruto de explorar la intersección entre narrativa y tecnología, siempre impulsada por el deseo de aprender, colaborar y ayudar a otros a conocer lo que a mí tanto me gusta hacer.\nMi trabajo abarca desde la enseñanza de Blender para principiantes en la Universidad Tecnológica Nacional en Buenos Aires, hasta el desarrollo de videojuegos completos para clientes. Entre las experiencias que me gusta destacar está mi trabajo en la Universidad de St. John’s, en la ciudad de Nueva York, entre 2024 y 2025, donde trabajé con tecnología de realidad aumentada para dispositivos móviles. Siempre estoy buscando nuevos desafíos, aprendiendo cosas nuevas y llevando mis ideas un paso más allá en cada proyecto.",
+      "description": "Soy Agustina Vinciguerra, desarrolladora de videojuegos con experiencia profesional desde 2022. Trabajo con Unity y Unreal Engine, con foco en interfaces, mecánicas de juego e integración de sistemas para PC y móviles. Participé en proyectos para Zelcar Games y Legends of Learning, y también desarrollé juegos para clientes desde mi estudio indie GreenTea.\nAdemás, trabajo en animación 3D con Blender y Maya y doy clases en la Universidad Tecnológica Nacional. Entre las experiencias que me gusta destacar está mi trabajo en la Universidad de St. John’s, en Nueva York, entre 2024 y 2025, con realidad aumentada para dispositivos móviles.",
       "skills": "Habilidades",
       "tags": [
         "Unity",
@@ -26,29 +26,29 @@
     "specializations": {
       "title": "Especializaciones",
       "unity": {
-        "title": "Unity Developer",
-        "description": "Desde el 2022, trabajo profesionalmente como Programadora de Videojuegos en Unity, completando proyectos que me desafíen y colaborando con grandes equipos.",
+        "title": "Desarrollo de videojuegos",
+        "description": "Unity y Unreal Engine para proyectos de PC y móviles. Mi experiencia abarca interfaces, mecánicas, integración de datos, optimización y colaboración con equipos de arte y UI/UX.",
         "button": "Ver más"
       },
       "animation": {
         "title": "Animadora 3D",
-        "description": "Actualmente estoy también especializándome en Animación 3D, con un enfoque en animación de personajes para videojuegos, principalmente en Blender y Maya.",
+        "description": "Animación de personajes para videojuegos en Blender y Maya. Mi experiencia incluye rigging, animación, lip sync e implementación en motor, además de docencia en herramientas 3D.",
         "button": "Ver más"
       }
     },
     "featured_projects": {
       "title": "Proyectos destacados",
       "project1": {
+        "title": "Magic Fruit World",
+        "description": "Magic Fruit World fue una oportunidad de trabajar en una producción para PC y móviles junto al equipo de Zelcar Games. Me enfoqué en las interfaces, la gestión de datos y la configuración del juego, en conjunto con el equipo de UI/UX. Esta experiencia me permitió afianzar mi trabajo en Unreal Engine y seguir creciendo en la colaboración entre diseño y programación."
+      },
+      "project2": {
         "title": "Day on the Farm",
         "description": "Day on the Farm marcó mi primer paso como líder: fundé mi propio estudio indie, gestioné directamente un contrato con un cliente real y logramos entregar el producto en tiempo y forma. Esta experiencia me dio una base sólida en liderazgo, organización y trato profesional con clientes."
       },
-      "project2": {
-        "title": "Demoreel de Animación 3D",
-        "description": "Mi demoreel de animación 3D resultó clave para mi formación profesional. Resume ocho proyectos donde recorrí el pipeline completo de animación. Pude experimentar, aprender técnica y mejorar artísticamente, consolidando mi perfil como animadora además de programadora."
-      },
       "project3": {
-        "title": "Acol",
-        "description": "Acol me enseñó sobre habilidades blandas: cuando mi equipo decidió no continuar, me hice cargo del desarrollo completo y lo llevé hasta el final por mi cuenta. Esa resiliencia me permitió crecer no solo en lo técnico, sino también en mi confianza para superar desafíos grandes."
+        "title": "In Stitches!",
+        "description": "In Stitches! fue un desafío para poner en práctica todo el proceso de crear un juego: desde la idea y el arte hasta las mecánicas, los niveles y la programación en Unity. Lo desarrollé enteramente por mi cuenta en unas 19 horas, distribuidas en cuatro días. Fue una oportunidad de conectar mis distintas habilidades y llevar una idea hasta un prototipo jugable en poco tiempo."
       }
     },
     "game_projects": {
@@ -66,7 +66,10 @@
           "TypeScript",
           "Localización",
           "WebGL"
-        ]
+        ],
+        "role": "Programación",
+        "contribution": "Sistemas principales y localización a cuatro idiomas en JavaScript y TypeScript.",
+        "result": "Proyecto universitario en equipo, destacado por su valor educativo."
       },
       "project2": {
         "folder": "HAIN",
@@ -78,19 +81,25 @@
           "Unreal Engine",
           "Blender",
           "Animación 3D"
-        ]
+        ],
+        "role": "Rigging y animación 3D",
+        "contribution": "Rig del personaje, animaciones, lip sync e integración con controles en Unreal Engine 4.",
+        "result": "Experiencia teatral 360° para domo; proyecto aún no publicado."
       },
       "project3": {
         "folder": "RAT",
         "title": "Rat!",
         "genre": "Todos > Juegos de Plataforma & Runners > Rat!",
         "date": "Mar 2022 - Jun 2022",
-        "description": "Rat! Es un juego de puzzles en 3D voxel art para Android, desarrollado en Unity. Los jugadores deben guiar a una rata a través de laberintos y escapar del laboratorio de un científico loco. Mi rol se basó en el diseño de assets, detección de inputs táctiles, programación de mecánicas principales, diseño e implementación de UI y condiciones de juego. Fue mi primer proyecto en mobile donde pude aprender sobre porting y controles táctiles. El juego obtuvo el 3er puesto entre más de diez proyectos en mi curso de la universidad.",
+        "description": "Rat! es un juego de puzzles en 3D voxel art para Android, desarrollado en Unity. Los jugadores deben guiar a una rata a través de laberintos y escapar del laboratorio de un científico loco. Mi rol se basó en el diseño de assets, detección de inputs táctiles, programación de mecánicas principales, diseño e implementación de UI y condiciones de juego. Fue mi primer proyecto en mobile donde pude aprender sobre porting y controles táctiles. El juego obtuvo el 3er puesto entre más de diez proyectos en mi curso de la universidad.",
         "tags": [
           "Unity",
           "Blender",
           "Android"
-        ]
+        ],
+        "role": "Desarrollo y assets",
+        "contribution": "Mecánicas, controles táctiles, assets e interfaz en Unity para Android.",
+        "result": "Tercer puesto entre más de diez proyectos de la asignatura."
       },
       "project4": {
         "folder": "NUM",
@@ -103,20 +112,26 @@
           "Educación",
           "Puzzles",
           "WebGL"
-        ]
+        ],
+        "role": "Programación y coordinación",
+        "contribution": "Mecánicas, interacción, documentación y coordinación con arte y cliente.",
+        "result": "Juego educativo desarrollado para Legends of Learning."
       },
       "project5": {
         "folder": "MEMO",
         "title": "Memo World",
         "genre": "Todos > Juegos de Puzzle > Memo World",
         "date": "Jul 2022 - Sep 2022",
-        "description": "Memo World es un prototipo de videojuego de puzzle para dispositivos móviles, donde adaptamos la clásica sopa de letras al formato digital. El juego fue diseñado para un público mayor, con el objetivo de estimular la memoria a través de una mecánica ya familiar y una interfaz clara e intuitiva. Fue desarrollado en Unity como parte de un proyecto universitario para la misma asignatura en la que también nació Rat!. Mis responsabilidades incluyeron programar las interacciones de la interfaz de usuario, implementar los assets y gestionar la build en formato APK. Este proyecto me ayudo a pensar en cómo diseñar las experiencias teniendo en cuenta el público objetivo, y cómo elementos como la interfaz pueden variar según las diferentes necesidades o costumbres.",
+        "description": "Memo World es un prototipo de videojuego de puzzle para dispositivos móviles, donde adaptamos la clásica sopa de letras al formato digital. El juego fue diseñado para un público mayor, con el objetivo de estimular la memoria a través de una mecánica ya familiar y una interfaz clara e intuitiva. Fue desarrollado en Unity como parte de un proyecto universitario para la misma asignatura en la que también nació Rat!. Mis responsabilidades incluyeron programar las interacciones de la interfaz de usuario, implementar los assets y gestionar la build en formato APK. Este proyecto me ayudó a pensar en cómo diseñar las experiencias teniendo en cuenta el público objetivo, y cómo elementos como la interfaz pueden variar según las diferentes necesidades o costumbres.",
         "tags": [
           "Unity",
           "Puzzle",
           "Sopa de letras",
           "Android"
-        ]
+        ],
+        "role": "Programación de UI",
+        "contribution": "Interacciones de interfaz, integración de assets y build APK en Unity.",
+        "result": "Prototipo universitario para estimular la memoria de personas mayores."
       },
       "project6": {
         "folder": "WAD",
@@ -128,21 +143,27 @@
           "Unity",
           "Educación",
           "WebGL"
-        ]
+        ],
+        "role": "Programación y coordinación",
+        "contribution": "Desarrollo desde cero, integración de assets, pruebas y build WebGL.",
+        "result": "Juego educativo sobre perímetro y área para Legends of Learning."
       },
       "project7": {
         "folder": "ACOL",
         "title": "Acol",
         "genre": "Todos > Juegos de Horror > Acol",
         "date": "Abr 2023 - Feb 2024",
-        "description": "Acol es un juego de terror, que combina un minijuego arcade 2D dentro de un mundo realista 3D. Desarrollado en Unity como parte de una materia universitaria, fui la principal responsable de programar el apartado 3D: puzzles, integración de escenas 2D y 3D, assets, animaciones y optimización gráfica (light baking, occlusion culling, LOD). A pesar de que el equipo se redujo drásticamente, logré terminar el proyecto y presentarlo por mi cuenta, recibiendo reconocimiento por mi dedicación y resiliencia.",
+        "description": "Acol es un juego de terror que combina un minijuego arcade 2D con un mundo realista en 3D. Lo desarrollé en Unity como parte de una materia universitaria y fui la principal responsable de programar el apartado 3D: puzzles, integración de escenas 2D y 3D, assets, animaciones y optimización gráfica mediante light baking, occlusion culling y LOD. Durante la producción asumí responsabilidades adicionales hasta completar y presentar el proyecto por mi cuenta. Fue una experiencia clave para afianzar mi autonomía técnica y mi capacidad de llevar un proyecto hasta el final.",
         "tags": [
           "Unity",
           "3D",
           "2D",
           "Horror",
           "PC"
-        ]
+        ],
+        "role": "Programación 3D",
+        "contribution": "Puzzles, integración 2D/3D y optimización: light baking, occlusion culling y LOD.",
+        "result": "Proyecto universitario completado y presentado de forma individual."
       },
       "project8": {
         "folder": "FARM",
@@ -155,21 +176,27 @@
           "Educación",
           "Puzzles",
           "WebGL"
-        ]
+        ],
+        "role": "Desarrollo y liderazgo de proyecto",
+        "contribution": "Mecánicas, puzzles, UI, integración de API y coordinación desde GreenTea.",
+        "result": "Primer proyecto del estudio, entregado al cliente en tiempo y forma."
       },
       "project9": {
         "folder": "DTCTV",
         "title": "DTCTV",
         "genre": "Todos > Juegos de Puzzle > DTCTV",
         "date": "Jul 2025 - Sep 2025",
-        "description": "DTCTV (Detective) es un videojuego de puzzles y misterio en 3D, desarrollado en Unity. A diferencia de otros proyectos, en este caso me sumé al equipo original en una etapa avanzada para ayudar a cerrar el juego. Mi trabajo consistió en testear y corregir errores en los tres primeros niveles (que ya estaban desarrollados pero tenían fallas que impedían el flujo de juego) y programar desde cero los tres niveles restantes. Esta experiencia me obligó a adaptar mi trabajo al código de otro programador (que seguía en el equipo, pero avocado a otras tareas) y a depender de las decisiones de los diseñadores sin involucrarme en el proceso creativo por primera vez, algo que me enseñó a ser flexible y trabajar en contextos de producción ya encaminados.",
+        "description": "DTCTV (Detective) es un videojuego de puzzles y misterio en 3D, desarrollado en Unity. Me sumé al equipo en una etapa avanzada para ayudar a completar el juego: testeé y corregí errores en los tres primeros niveles y programé desde cero los tres restantes. Trabajé sobre una base de código existente, en coordinación con el equipo de programación y diseño. La experiencia me permitió afianzar mi capacidad de adaptación y colaboración en una producción ya encaminada.",
         "tags": [
           "Unity",
           "Puzzle",
           "3D",
           "Cartoon",
           "PC"
-        ]
+        ],
+        "role": "Programación y corrección de errores",
+        "contribution": "Corrección de los tres primeros niveles y programación de los tres restantes.",
+        "result": "Incorporación a una producción avanzada para ayudar a completar el juego."
       },
       "project10": {
         "folder": "GAT",
@@ -185,7 +212,10 @@
         "genre": "Juegos móviles > Endless stacker > Gatastrofe",
         "date": "Mediados de 2025",
         "summary": "Un endless stacker de gatos para iOS y Android, hecho para aprender más sobre desarrollo móvil.",
-        "description": "Gatastrofe es un endless stacker para móviles, tanto iOS como Android, que hice a mediados de 2025 para aprender un poco más sobre el desarrollo móvil.\n\nEs una idea desarrollada enteramente por mí, sencilla tanto en lo visual como en sus mecánicas. La idea fue armar este juego para aprender de primera mano a integrar una base de datos externa —Firebase, en este caso— para gestionar los datos de los usuarios, incorporar anuncios y trabajar en la optimización. Y, sobre todo, fue mi primera experiencia trabajando con dispositivos de Apple."
+        "description": "Gatastrofe es un endless stacker para móviles, tanto iOS como Android, que hice a mediados de 2025 para aprender un poco más sobre el desarrollo móvil.\n\nEs una idea desarrollada enteramente por mí, sencilla tanto en lo visual como en sus mecánicas. La idea fue armar este juego para aprender de primera mano a integrar una base de datos externa —Firebase, en este caso— para gestionar los datos de los usuarios, incorporar anuncios y trabajar en la optimización. Y, sobre todo, fue mi primera experiencia trabajando con dispositivos de Apple.",
+        "role": "Desarrollo integral",
+        "contribution": "Concepto, mecánicas, Firebase, anuncios y optimización para iOS y Android.",
+        "result": "Juego propio y primera experiencia de desarrollo con dispositivos de Apple."
       },
       "project11": {
         "folder": "MFW",
@@ -206,7 +236,20 @@
         "title": "Magic Fruit World",
         "genre": "Juegos PC > Plataformas 2.5D > Magic Fruit World",
         "date": "Septiembre de 2025 — Diciembre de 2026",
-        "description": "Magic Fruit World es un videojuego de plataformas en 2.5D para computadoras y móviles, desarrollado por Zelcar Games, empresa en la que trabajé desde septiembre de 2025 hasta diciembre de 2026. Mis tareas estuvieron enfocadas principalmente en el desarrollo de las interfaces, trabajando en conjunto con el equipo de UI/UX, la gestión de datos y la configuración del juego, entre otras.\n\nMagic Fruit World ya se encuentra disponible tanto en Steam como en el App Store, ¡y es gratuito!"
+        "description": "Magic Fruit World es un videojuego de plataformas en 2.5D para computadoras y móviles, desarrollado por Zelcar Games, empresa en la que trabajé desde septiembre de 2025 hasta diciembre de 2026. Mis tareas estuvieron enfocadas principalmente en el desarrollo de las interfaces, trabajando en conjunto con el equipo de UI/UX, la gestión de datos y la configuración del juego, entre otras.\n\nMagic Fruit World ya se encuentra disponible tanto en Steam como en el App Store, ¡y es gratuito!",
+        "role": "Desarrollo de interfaces",
+        "contribution": "Implementación de UI junto al equipo de UI/UX, gestión de datos y configuración del juego.",
+        "result": "Proyecto de Zelcar Games publicado en Steam y App Store.",
+        "links": [
+          {
+            "label": "Steam",
+            "url": "https://store.steampowered.com/app/4217360/"
+          },
+          {
+            "label": "App Store",
+            "url": "https://apps.apple.com/us/app/magic-fruit-world/id6759302289"
+          }
+        ]
       },
       "project12": {
         "folder": "INST",
@@ -229,7 +272,10 @@
         ],
         "genre": "Juegos móviles > Puzzles > In Stitches!",
         "summary": "Un prototipo de puzzles y fusión de botones, desarrollado en Unity en unas 19 horas a lo largo de cuatro días.",
-        "description": "In Stitches! es un prototipo de videojuego desarrollado enteramente por mí: desde el concepto, la idea y el arte hasta el diseño de niveles, la progresión, las mecánicas y el desarrollo del producto en Unity. Lo hice como parte de un desafío dentro de Zelcar Games que consistía en hacer un juego en dos semanas. In Stitches! llevó aproximadamente 19 horas de desarrollo en total, distribuidas a lo largo de cuatro días.\n\nSe trata de un juego de puzzles donde la mecánica principal consiste en fusionar botones del mismo color y tier, representado por el número que aparece debajo de cada botón. Al completar los niveles, se desbloquean prendas para la colección."
+        "description": "In Stitches! es un prototipo de videojuego desarrollado enteramente por mí: desde el concepto, la idea y el arte hasta el diseño de niveles, la progresión, las mecánicas y el desarrollo del producto en Unity. Lo hice como parte de un desafío dentro de Zelcar Games que consistía en hacer un juego en dos semanas. In Stitches! llevó aproximadamente 19 horas de desarrollo en total, distribuidas a lo largo de cuatro días.\n\nSe trata de un juego de puzzles donde la mecánica principal consiste en fusionar botones del mismo color y tier, representado por el número que aparece debajo de cada botón. Al completar los niveles, se desbloquean prendas para la colección.",
+        "role": "Desarrollo integral",
+        "contribution": "Concepto, arte, niveles, progresión y mecánicas en Unity.",
+        "result": "Prototipo realizado en unas 19 horas, distribuidas en cuatro días."
       },
       "project13": {
         "folder": "PUENTE",
@@ -250,7 +296,10 @@
         ],
         "genre": "Juegos móviles > Stacker 3D > Puente Tower",
         "summary": "Un stacker 3D creado para el stand de una expo, en colaboración con mis amigos de Leak Studio.",
-        "description": "Puente Tower es un juego que nació de una manera un poco diferente: una empresa de desarrollos inmobiliarios necesitaba un juego corto, sencillo y atractivo para el stand de una expo. Este proyecto lo desarrollamos en conjunto con mis amigos de Leak Studio, un estudio de diseño gráfico que se acercó a mí para llevarlo a cabo. Ellos se encargaron de la parte visual, mientras que yo me encargué de la idea del juego, las mecánicas y, lógicamente, el desarrollo del videojuego.\n\nEl primer paso fue ofrecerle al cliente una serie de ideas con diferentes mecánicas, simples pero atractivas para este tipo de juegos. Una vez que decidieron ir por un stacker 3D limitado, nos pusimos manos a la obra.\n\nEl juego fue un éxito en la expo, con cientos de usuarios que disfrutaron de la experiencia. ¡Y si ganaban, se llevaban un premio!"
+        "description": "Puente Tower es un juego que nació de una manera un poco diferente: una empresa de desarrollos inmobiliarios necesitaba un juego corto, sencillo y atractivo para el stand de una expo. Este proyecto lo desarrollamos en conjunto con mis amigos de Leak Studio, un estudio de diseño gráfico que se acercó a mí para llevarlo a cabo. Ellos se encargaron de la parte visual, mientras que yo me encargué de la idea del juego, las mecánicas y, lógicamente, el desarrollo del videojuego.\n\nEl primer paso fue ofrecerle al cliente una serie de ideas con diferentes mecánicas, simples pero atractivas para este tipo de juegos. Una vez que decidieron ir por un stacker 3D limitado, nos pusimos manos a la obra.\n\nEl juego fue un éxito en la expo, con cientos de usuarios que disfrutaron de la experiencia. ¡Y si ganaban, se llevaban un premio!",
+        "role": "Diseño de juego y desarrollo",
+        "contribution": "Propuesta de mecánicas y desarrollo; diseño visual a cargo de Leak Studio.",
+        "result": "Experiencia para una expo, disfrutada por cientos de visitantes."
       }
     },
     "animation_projects": {
@@ -289,8 +338,8 @@
       "copyright": "© 2025 Agustina Vinciguerra. Todos los derechos reservados."
     },
     "visual": {
-      "title": "Game Dev & Animación 3D",
-      "intro": "Creo experiencias interactivas que combinan tecnología, narrativa y expresión artística.",
+      "title": "Game Developer",
+      "intro": "Desarrollo videojuegos para PC y móviles, desde las interfaces hasta las mecánicas de juego. También trabajo en animación 3D y docencia.",
       "view": "Ver proyectos",
       "games": "Juegos PC",
       "mobile": "Juegos móviles",
@@ -311,7 +360,12 @@
       "pcIntro": "Videojuegos y experiencias interactivas: programación, mundos y mecánicas que invitan a jugar.",
       "animationIntro": "Personajes en movimiento, historias y expresión. Una selección de mi trabajo en animación 3D.",
       "teachingIntro": "Compartir herramientas, acompañar procesos y transformar ideas en nuevas habilidades para el mundo 3D.",
-      "soonTag": "#Próximamente"
+      "soonTag": "#Próximamente",
+      "focus": "Unity · Unreal Engine · UI y gameplay",
+      "details": "Ver mi aporte",
+      "role": "Mi rol",
+      "contribution": "Mi aporte",
+      "result": "Resultado"
     }
   },
   "en": {
@@ -327,7 +381,7 @@
     "about": {
       "title": "About me",
       "name": "Agustina Vinciguerra",
-      "description": "My name is Agustina Vinciguerra, I'm a game developer and 3D animator who loves mixing technical precision with artistic expression to create immersive, interactive and engaging experiences. With a background in programming, animation, and emerging media, I'm passionate about exploring the intersection of storytelling and technology, always driven by a strong interest in education and collaboration.\nMy work ranges from teaching introductory 3D animation at Universidad Tecnológica Nacional in Buenos Aires to developing video games for a variety of clients. One experience I especially like to highlight is my work at St. John's University in New York City between 2024 and 2025, where I researched and implemented AR technologies for mobile devices. I'm always eager to learn, experiment, and push my own boundaries with every project I take on.",
+      "description": "I’m Agustina Vinciguerra, a game developer working professionally since 2022. I work with Unity and Unreal Engine, focusing on interfaces, gameplay mechanics and system integration for PC and mobile. I’ve contributed to projects for Zelcar Games and Legends of Learning, and developed client games through my indie studio, GreenTea.\nI also work in 3D animation with Blender and Maya and teach at Universidad Tecnológica Nacional. One experience I especially like to highlight is my work at St. John’s University in New York between 2024 and 2025, using augmented reality for mobile devices.",
       "skills": "Skills",
       "tags": [
         "Unity",
@@ -341,29 +395,29 @@
     "specializations": {
       "title": "Specializations",
       "unity": {
-        "title": "Unity Developer",
-        "description": "Since 2022, I have been working professionally as a Game Developer in Unity, completing challenging projects and collaborating with great teams.",
+        "title": "Game development",
+        "description": "Unity and Unreal Engine for PC and mobile projects. My experience covers interfaces, gameplay mechanics, data integration, optimization and collaboration with art and UI/UX teams.",
         "button": "See more"
       },
       "animation": {
         "title": "3D Animator",
-        "description": "I am also specializing in 3D Animation, focusing on character animation for video games, primarily in Blender and Maya.",
+        "description": "Character animation for games in Blender and Maya. My experience includes rigging, animation, lip sync and engine integration, alongside teaching 3D tools.",
         "button": "See more"
       }
     },
     "featured_projects": {
       "title": "Featured projects",
       "project1": {
+        "title": "Magic Fruit World",
+        "description": "Magic Fruit World gave me the opportunity to work on a PC and mobile production alongside the team at Zelcar Games. I focused on interfaces, data management and game configuration, working with the UI/UX team. This experience helped me strengthen my work in Unreal Engine and grow in the collaboration between design and programming."
+      },
+      "project2": {
         "title": "Day on the Farm",
         "description": "Day on the Farm marked my first step as a leader: I founded my own indie studio, directly managed a contract with a real client, and successfully delivered the product on time. This experience gave me a solid foundation in leadership, organization, and professional client relations."
       },
-      "project2": {
-        "title": "3D Animator Demoreel",
-        "description": "My 3D animation demoreel was key to my professional training. It summarizes eight projects where I went through the complete animation pipeline. I got to experiment, learn new techniques, and grow artistically, consolidating my profile as an animator in addition to being a developer."
-      },
       "project3": {
-        "title": "Acol",
-        "description": "Acol taught me a lot about soft skills: when my team decided not to continue working on the project, I took charge of the entire development and carried it through to completion on my own. This resilience allowed me to grow not only technically but also in my confidence to overcome large challenges."
+        "title": "In Stitches!",
+        "description": "In Stitches! challenged me to put the whole game creation process into practice: from the idea and art to mechanics, levels and programming in Unity. I developed it entirely on my own in around 19 hours, spread over four days. It was an opportunity to bring my different skills together and turn an idea into a playable prototype in a short time."
       }
     },
     "game_projects": {
@@ -381,7 +435,10 @@
           "TypeScript",
           "Localization",
           "WebGL"
-        ]
+        ],
+        "role": "Programming",
+        "contribution": "Core systems and localization into four languages in JavaScript and TypeScript.",
+        "result": "University team project recognized for its educational value."
       },
       "project2": {
         "folder": "HAIN",
@@ -393,7 +450,10 @@
           "Unreal Engine",
           "Blender",
           "3D Animation"
-        ]
+        ],
+        "role": "Rigging and 3D animation",
+        "contribution": "Character rig, animation, lip sync and controller integration in Unreal Engine 4.",
+        "result": "A 360° dome theatre experience; not yet released."
       },
       "project3": {
         "folder": "RAT",
@@ -405,7 +465,10 @@
           "Unity",
           "Blender",
           "Android"
-        ]
+        ],
+        "role": "Development and assets",
+        "contribution": "Gameplay, touch controls, assets and UI in Unity for Android.",
+        "result": "Third place among more than ten course projects."
       },
       "project4": {
         "folder": "NUM",
@@ -418,7 +481,10 @@
           "Education",
           "Puzzles",
           "WebGL"
-        ]
+        ],
+        "role": "Programming and coordination",
+        "contribution": "Gameplay, interaction, documentation and coordination with art and the client.",
+        "result": "Educational game developed for Legends of Learning."
       },
       "project5": {
         "folder": "MEMO",
@@ -431,7 +497,10 @@
           "Puzzle",
           "Word Search",
           "Android"
-        ]
+        ],
+        "role": "UI programming",
+        "contribution": "Interface interactions, asset integration and APK build in Unity.",
+        "result": "University prototype designed to support memory in older adults."
       },
       "project6": {
         "folder": "WAD",
@@ -443,21 +512,27 @@
           "Unity",
           "Education",
           "WebGL"
-        ]
+        ],
+        "role": "Programming and coordination",
+        "contribution": "Development from scratch, asset integration, testing and WebGL build.",
+        "result": "Educational game about perimeter and area for Legends of Learning."
       },
       "project7": {
         "folder": "ACOL",
         "title": "Acol",
         "genre": "All games > Horror Games > Acol",
         "date": "Apr 2023 - Feb 2024",
-        "description": "Acol is a horror video game that combines a 2D arcade minigame within a realistic 3D world. Developed in Unity as part of a university course, I was the main programmer responsible for the 3D aspects: puzzles, integration of 2D and 3D scenes, assets, animations, and graphical optimization (light baking, occlusion culling, LOD). Despite the team being drastically reduced, I managed to complete the project and present it on my own, receiving recognition for my dedication and resilience.",
+        "description": "Acol is a horror game combining a 2D arcade minigame with a realistic 3D world. Developed in Unity as a university project, I was primarily responsible for 3D programming: puzzles, 2D and 3D scene integration, assets, animations and graphical optimization through light baking, occlusion culling and LOD. During production I took on additional responsibilities and completed and presented the project independently. It was an important experience in building my technical autonomy and ability to see a project through.",
         "tags": [
           "Unity",
           "3D",
           "2D",
           "Horror",
           "PC"
-        ]
+        ],
+        "role": "3D programming",
+        "contribution": "Puzzles, 2D/3D integration and optimization: light baking, occlusion culling and LOD.",
+        "result": "University project completed and presented independently."
       },
       "project8": {
         "folder": "FARM",
@@ -470,21 +545,27 @@
           "Education",
           "Puzzles",
           "WebGL"
-        ]
+        ],
+        "role": "Development and project leadership",
+        "contribution": "Gameplay, puzzles, UI, API integration and coordination through GreenTea.",
+        "result": "The studio’s first project, delivered to the client on time."
       },
       "project9": {
         "folder": "DTCTV",
         "title": "DTCTV",
         "genre": "All games > Puzzle Games > DTCTV",
         "date": "Jul 2025 - Sep 2025",
-        "description": "DTCTV (Detective) is a 3D puzzle and mystery video game developed in Unity. Unlike other projects, in this case I joined the original team at an advanced stage to help wrap up the game. My work consisted of testing and fixing bugs in the first three levels (which were already developed but had errors that interfered with the game flow) and programming the remaining three levels from scratch. This experience forced me to adapt my work to another programmer's code (who was still on the team but focused on other tasks) and to depend on the designers' decisions without getting involved in the creative process for the first time, something that taught me to be flexible and work in already established production contexts.",
+        "description": "DTCTV (Detective) is a 3D puzzle and mystery game developed in Unity. I joined the team at an advanced stage to help complete the game: I tested and fixed bugs in the first three levels and programmed the remaining three from scratch. I worked with an existing codebase, coordinating with the programming and design team. The experience strengthened my ability to adapt and collaborate in an ongoing production.",
         "tags": [
           "Unity",
           "Puzzles",
           "3D",
           "Cartoon",
           "PC"
-        ]
+        ],
+        "role": "Programming and bug fixing",
+        "contribution": "Bug fixes for the first three levels and development of the remaining three.",
+        "result": "Joined an advanced production to help complete the game."
       },
       "project10": {
         "folder": "GAT",
@@ -500,7 +581,10 @@
         "genre": "Mobile games > Endless stacker > Catastrophe",
         "date": "Mid-2025",
         "summary": "An endless cat stacker for iOS and Android, made to learn more about mobile development.",
-        "description": "Catastrophe is an endless stacker for mobile, both iOS and Android, that I made in mid-2025 to learn a bit more about mobile development.\n\nIt’s an idea I developed entirely on my own, with simple visuals and mechanics. I put this game together to get hands-on experience integrating an external database —Firebase, in this case— to manage user data, adding in-game ads and working on optimization. And, above all, it was my first experience working with Apple devices."
+        "description": "Catastrophe is an endless stacker for mobile, both iOS and Android, that I made in mid-2025 to learn a bit more about mobile development.\n\nIt’s an idea I developed entirely on my own, with simple visuals and mechanics. I put this game together to get hands-on experience integrating an external database —Firebase, in this case— to manage user data, adding in-game ads and working on optimization. And, above all, it was my first experience working with Apple devices.",
+        "role": "Solo development",
+        "contribution": "Concept, gameplay, Firebase, ads and optimization for iOS and Android.",
+        "result": "Personal game and first development experience with Apple devices."
       },
       "project11": {
         "folder": "MFW",
@@ -521,7 +605,20 @@
         "title": "Magic Fruit World",
         "genre": "PC Games > 2.5D Platformer > Magic Fruit World",
         "date": "September 2025 — December 2026",
-        "description": "Magic Fruit World is a 2.5D platformer for computers and mobile devices, developed by Zelcar Games, where I worked from September 2025 to December 2026. My tasks focused mainly on developing interfaces alongside the UI/UX team, data management and game configuration, among other things.\n\nMagic Fruit World is already available on both Steam and the App Store, and it’s free!"
+        "description": "Magic Fruit World is a 2.5D platformer for computers and mobile devices, developed by Zelcar Games, where I worked from September 2025 to December 2026. My tasks focused mainly on developing interfaces alongside the UI/UX team, data management and game configuration, among other things.\n\nMagic Fruit World is already available on both Steam and the App Store, and it’s free!",
+        "role": "Interface development",
+        "contribution": "UI implementation alongside the UI/UX team, data management and game configuration.",
+        "result": "Zelcar Games project released on Steam and the App Store.",
+        "links": [
+          {
+            "label": "Steam",
+            "url": "https://store.steampowered.com/app/4217360/"
+          },
+          {
+            "label": "App Store",
+            "url": "https://apps.apple.com/us/app/magic-fruit-world/id6759302289"
+          }
+        ]
       },
       "project12": {
         "folder": "INST",
@@ -544,7 +641,10 @@
         ],
         "genre": "Mobile games > Puzzles > In Stitches!",
         "summary": "A button-merging puzzle prototype, developed in Unity in around 19 hours over four days.",
-        "description": "In Stitches! is a game prototype I developed entirely on my own: from the concept, idea and art to the level design, progression, mechanics and development in Unity. I made it as part of a challenge at Zelcar Games to make a game in two weeks. In Stitches! took around 19 hours of development in total, spread over four days.\n\nIt’s a puzzle game where the main mechanic is merging buttons of the same color and tier, represented by the number below each button. Completing levels unlocks garments for your collection."
+        "description": "In Stitches! is a game prototype I developed entirely on my own: from the concept, idea and art to the level design, progression, mechanics and development in Unity. I made it as part of a challenge at Zelcar Games to make a game in two weeks. In Stitches! took around 19 hours of development in total, spread over four days.\n\nIt’s a puzzle game where the main mechanic is merging buttons of the same color and tier, represented by the number below each button. Completing levels unlocks garments for your collection.",
+        "role": "Solo development",
+        "contribution": "Concept, art, levels, progression and gameplay in Unity.",
+        "result": "Prototype built in around 19 hours spread over four days."
       },
       "project13": {
         "folder": "PUENTE",
@@ -565,7 +665,10 @@
         ],
         "genre": "Mobile games > 3D Stacker > Puente Tower",
         "summary": "A 3D stacker created for an expo booth, in collaboration with my friends at Leak Studio.",
-        "description": "Puente Tower is a game that came about a little differently: a real estate development company needed a short, simple and engaging game for an expo booth. I developed this project alongside my friends at Leak Studio, a graphic design studio that reached out to me to bring it to life. They handled the visuals, while I took care of the game idea, the mechanics and, of course, the game development.\n\nThe first step was to offer the client a range of ideas with different mechanics, simple but engaging for this kind of game. Once they decided on a 3D stacker with a set limit, we got to work.\n\nThe game was a hit at the expo, with hundreds of visitors enjoying the experience. And if they won, they got a prize!"
+        "description": "Puente Tower is a game that came about a little differently: a real estate development company needed a short, simple and engaging game for an expo booth. I developed this project alongside my friends at Leak Studio, a graphic design studio that reached out to me to bring it to life. They handled the visuals, while I took care of the game idea, the mechanics and, of course, the game development.\n\nThe first step was to offer the client a range of ideas with different mechanics, simple but engaging for this kind of game. Once they decided on a 3D stacker with a set limit, we got to work.\n\nThe game was a hit at the expo, with hundreds of visitors enjoying the experience. And if they won, they got a prize!",
+        "role": "Game design and development",
+        "contribution": "Gameplay proposals and development; visual design by Leak Studio.",
+        "result": "An expo experience enjoyed by hundreds of visitors."
       }
     },
     "animation_projects": {
@@ -604,8 +707,8 @@
       "copyright": "© 2025 Agustina Vinciguerra. All rights reserved."
     },
     "visual": {
-      "title": "Game Dev & 3D Animation",
-      "intro": "I create interactive experiences that combine technology, storytelling and artistic expression.",
+      "title": "Game Developer",
+      "intro": "I develop games for PC and mobile, from interfaces to gameplay systems. I also work in 3D animation and teaching.",
       "view": "View projects",
       "games": "PC Games",
       "mobile": "Mobile games",
@@ -626,7 +729,12 @@
       "pcIntro": "Video games and interactive experiences: code, worlds and mechanics that invite you to play.",
       "animationIntro": "Characters in motion, stories and expression. A selection of my work in 3D animation.",
       "teachingIntro": "Sharing tools, supporting creative journeys and turning ideas into new skills for the world of 3D.",
-      "soonTag": "#ComingSoon"
+      "soonTag": "#ComingSoon",
+      "focus": "Unity · Unreal Engine · UI & gameplay",
+      "details": "View my contribution",
+      "role": "My role",
+      "contribution": "My contribution",
+      "result": "Outcome"
     }
   }
 }

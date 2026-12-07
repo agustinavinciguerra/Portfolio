@@ -114,6 +114,8 @@ class ModalManager {
                             <h3 class="game-modal-title">"Game Title"</h3>
                         </div>
                         <div class="game-modal-content">
+                            <dl class="project-summary"></dl>
+                            <div class="game-store-links"></div>
                             <div class="game-modal-gallery"></div>
                             <div class="game-modal-empty">
                                 <div class="date-container">
@@ -190,6 +192,30 @@ class ModalManager {
         const gallery = this.currentGameModal.querySelector('.game-modal-gallery');
         gallery.querySelectorAll('video').forEach(video => video.pause());
         this.currentGameModal.classList.toggle('portrait-game', Boolean(gameData?.portrait));
+        const summary = this.currentGameModal.querySelector('.project-summary');
+        summary.replaceChildren();
+        for (const key of ['role', 'contribution', 'result']) {
+            if (!gameData?.[key]) continue;
+            const item = document.createElement('div');
+            const label = document.createElement('dt');
+            const value = document.createElement('dd');
+            label.textContent = translator.getText(`visual.${key}`);
+            value.textContent = gameData[key];
+            item.append(label, value);
+            summary.append(item);
+        }
+        summary.hidden = !summary.children.length;
+        const storeLinks = this.currentGameModal.querySelector('.game-store-links');
+        storeLinks.replaceChildren();
+        for (const store of gameData?.links || []) {
+            const link = document.createElement('a');
+            link.href = store.url;
+            link.textContent = store.label + ' ↗';
+            link.target = '_blank';
+            link.rel = 'noopener noreferrer';
+            storeLinks.append(link);
+        }
+        storeLinks.hidden = !storeLinks.children.length;
 
         if (gameData && gameData.title) {
             title.textContent = gameData.title;
@@ -317,6 +343,7 @@ function openGameProject(gameId) {
     const folder = translator.getText(`game_projects.${gameId}.folder`) || gameId;
 
     const gameData = {
+        ...Object.fromEntries(['role', 'contribution', 'result', 'links'].map(key => [key, translator.translations[translator.currentLanguage]?.game_projects?.[gameId]?.[key]])),
         portrait: Boolean(translator.translations[translator.currentLanguage]?.game_projects?.[gameId]?.portrait),
         title: translator.getText(`game_projects.${gameId}.title`) || 'Proyecto de Videojuego',
         genre: translator.getText(`game_projects.${gameId}.genre`) || '',

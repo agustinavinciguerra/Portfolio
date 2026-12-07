@@ -1,0 +1,172 @@
+
+/* Restore the published featured section; keep other portfolio changes. */
+main .project-highlights{--light-lilac:#c1aae2;--text-color:#0e0e0e;--secondary-color:#ececec;margin:0;border-radius:0}
+main .project-highlights .project{border-radius:24px;overflow:hidden;min-height:0;box-shadow:none;transform:none}
+main .project-highlights .project-img{min-height:0;background:transparent}
+main .project-highlights .project-info{padding:0}
+main .project-highlights {
+    background-color: var(--text-color);
+    display: flex;
+    flex-direction: column;
+    padding: 4rem;
+}main .project-highlights h2 {
+    color: var(--secondary-color);
+    margin: 0 0 3rem 0;
+}main .project-highlights .project {
+    background-color: var(--light-lilac);
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    box-sizing: border-box;
+    margin: 0 0 2rem 0;
+    height: 12rem;
+    max-width: auto;
+    padding-right: 1rem;
+    padding-left: 0;
+}main .project-highlights .project-img {
+    flex: 1;
+    min-width: 20rem;
+    height: 12rem;
+    overflow: hidden;
+    align-items: stretch;
+    position: relative;
+    transition: flex 0.3s ease;
+}main .project-highlights .project-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    flex: 1;
+}main .project-highlights .project-img video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    z-index: 2;
+    transition: opacity 0.3s ease; 
+}main .project-highlights .project-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    flex: 1;
+    z-index: 1; 
+    transition: opacity 0.3s ease; 
+}main .project-highlights .project-info h3 {
+    text-align: left;
+    margin: 0 0 .3rem 0;
+    font-size: 1.5rem;
+}main .project-highlights .project-info p {
+    text-align: left;
+    margin: 0;
+    font-size: 1rem; 
+}main .project-highlights .project-info {
+    margin: 2rem;
+}main .project-highlights .project:nth-child(even) {
+    flex-direction: row-reverse;
+    padding-left: 1rem;
+    padding-right: 0;
+}main .project-highlights .project:nth-child(even) .project-info p,
+main .project-highlights .project:nth-child(even) .project-info h3 {
+    text-align: right;
+}main .project-highlights .project-img:hover {
+    flex: 5;
+    transition: flex 0.3s ease;
+}main .project-highlights .project-img:hover  ~ .project-info p {
+    opacity: 0;
+    transition: opacity 0.15s ease;
+}main .project-highlights .project-img:hover ~ .project-info {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}main .project-highlights .project-img:hover ~ .project-info h3 { 
+    margin: 0; 
+    text-align: left; 
+    transition: font-size 0.15s ease; 
+}main .project-highlights .project:nth-child(even) .project-img:hover ~ .project-info h3 { 
+    align-items: flex-end;
+    text-align: right;
+    margin: 0 0 0 90%;
+    transition: all 0.15s ease;
+}main .project-highlights .project:nth-child(even) .project-img:hover {
+    flex: 5;
+}main .project-highlights .project-info {
+    flex: 2;
+    transition: flex 0.15s ease;
+}
+
+@media (max-width: 1439px) {main .project-highlights {
+        align-items: center;
+        padding: 2rem 0;
+    }main .project-highlights .project,
+main .project-highlights .project:nth-child(even) {
+        flex-direction: column;
+        align-items: center; 
+        text-align: center;
+        min-height: auto;
+        height: auto;
+        margin-left: 0;
+        margin-right: 0;
+        padding: 0;
+        width: 100%;
+    }main .project-highlights .project-img {
+        min-width: 100%;
+        width: 100%;
+        height: 12rem;
+        margin: 0;
+    }main .project-highlights .project-info {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        margin: 1.5rem 1rem 1.5rem 1rem;
+        width: 100%;
+    }main .project-highlights .project-info h3,
+main .project-highlights .project-info p {
+        margin: 0;
+        text-align: center !important;
+    }main .project-highlights .project-img:hover {
+        transition: none !important;
+    }main .project-highlights .project-img:hover ~ .project-info p {
+        opacity: 1 !important;
+        transition: none !important;
+    }main .project-highlights .project-img:hover ~ .project-info {
+        overflow: hidden !important;
+    }main .project-highlights .project-img:hover ~ .project-info h3 {
+        transition: none !important;
+    }main .project-highlights .project:nth-child(even) .project-img:hover ~ .project-info h3 {
+        align-items: inherit !important;
+        text-align: inherit !important;
+        margin: 0 !important;
+        transition: none !important;
+    }main .project-highlights .project:nth-child(even) .project-img:hover {
+        transition: none !important;
+    }
+}
+
+@media (min-width: 1440px) {main .project-highlights {
+        padding: 8rem;
+    }main .project-highlights .project {
+        max-width: 500rem;
+        height: 17rem;
+    }main .project-highlights .project-img {
+        min-width: 30rem;
+        height: 17rem;
+    }main .project-highlights .project-info h3 {
+        font-size: 2.5rem;
+    }main .project-highlights .project-info p {
+        font-size: 1.5rem; 
+    }
+}
+
+
+/* Project covers: keep logos whole; frame the In Stitches title. */
+main .project-highlights .featured-mfw{background:linear-gradient(145deg,#ffe5ba,#f5bf9c)}
+main .project-highlights .featured-puente{background:linear-gradient(145deg,#d7edf5,#aed2e2)}
+main .project-highlights .featured-mfw>img,main .project-highlights .featured-puente>img{object-fit:contain;padding:12px}
+main .project-highlights .featured-stitches>img{object-position:center 18%}
+main .project-highlights .featured-mfw{background:#050505}
+main .project-highlights .featured-mfw>img{object-fit:cover;padding:0}
