@@ -199,9 +199,8 @@ class ModalManager {
             genre.textContent = gameData.genre;
         }
 
-        if (gameData && gameData.date) {
-            date.textContent = gameData.date;
-        }
+        date.textContent = gameData?.date || '';
+        date.closest('.date-container').hidden = !gameData?.date;
 
         if (gameData && gameData.description) {
             description.textContent = gameData.description;
@@ -324,7 +323,7 @@ function openGameProject(gameId) {
         date: translator.getText(`game_projects.${gameId}.date`) || '',
         description: translator.getText(`game_projects.${gameId}.description`) || '',
         tags: translator.getText(`game_projects.${gameId}.tags`) || [],
-        images: [
+        images: translator.translations[translator.currentLanguage]?.game_projects?.[gameId]?.images || [
             `vds/${folder}/video.mp4`,
             `imgs/${folder}/game1.png`,
             `imgs/${folder}/game2.png`,

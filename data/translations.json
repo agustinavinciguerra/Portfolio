@@ -12,7 +12,7 @@
     "about": {
       "title": "Sobre mí",
       "name": "Agustina Vinciguerra",
-      "description": "Mi nombre es Agustina Vinciguerra, soy desarrolladora de videojuegos y animadora 3D. Mi pasión es combinar la precisión técnica con la expresión artística para crear experiencias interactivas inmersivas y atrapantes. Con formación en programación, animación y medios emergentes, disfruto de explorar la intersección entre narrativa y tecnología, siempre impulsada por el deseo de aprender, colaborar y ayudar a otros a conocer lo que a mí tanto me gusta hacer.\nMi trabajo abarca desde la enseñanza de Blender para principiantes en la Universidad Tecnológica Nacional en Buenos Aires, hasta el desarrollo de videojuegos completos para clientes. El pasado año, tuve la oportunidad de trabajar en la Universidad de St. John’s, en la ciudad de Nueva York, utilizando tecnología de realidad aumentada para dispositivos móviles. Siempre estoy buscando nuevos desafíos, aprendiendo cosas nuevas y llevando mis ideas un paso más allá en cada proyecto.",
+      "description": "Mi nombre es Agustina Vinciguerra, soy desarrolladora de videojuegos y animadora 3D. Mi pasión es combinar la precisión técnica con la expresión artística para crear experiencias interactivas inmersivas y atrapantes. Con formación en programación, animación y medios emergentes, disfruto de explorar la intersección entre narrativa y tecnología, siempre impulsada por el deseo de aprender, colaborar y ayudar a otros a conocer lo que a mí tanto me gusta hacer.\nMi trabajo abarca desde la enseñanza de Blender para principiantes en la Universidad Tecnológica Nacional en Buenos Aires, hasta el desarrollo de videojuegos completos para clientes. Entre las experiencias que me gusta destacar está mi trabajo en la Universidad de St. John’s, en la ciudad de Nueva York, entre 2024 y 2025, donde trabajé con tecnología de realidad aumentada para dispositivos móviles. Siempre estoy buscando nuevos desafíos, aprendiendo cosas nuevas y llevando mis ideas un paso más allá en cada proyecto.",
       "skills": "Habilidades",
       "tags": [
         "Unity",
@@ -186,6 +186,71 @@
         "date": "Mediados de 2025",
         "summary": "Un endless stacker de gatos para iOS y Android, hecho para aprender más sobre desarrollo móvil.",
         "description": "Gatastrofe es un endless stacker para móviles, tanto iOS como Android, que hice a mediados de 2025 para aprender un poco más sobre el desarrollo móvil.\n\nEs una idea desarrollada enteramente por mí, sencilla tanto en lo visual como en sus mecánicas. La idea fue armar este juego para aprender de primera mano a integrar una base de datos externa —Firebase, en este caso— para gestionar los datos de los usuarios, incorporar anuncios y trabajar en la optimización. Y, sobre todo, fue mi primera experiencia trabajando con dispositivos de Apple."
+      },
+      "project11": {
+        "folder": "MFW",
+        "tags": [
+          "UnrealEngine",
+          "Platformer",
+          "2.5D",
+          "PC",
+          "Mobile"
+        ],
+        "images": [
+          "vds/MFW/video.mp4",
+          "imgs/MFW/MainMenu.jpg",
+          "imgs/MFW/Gameplay.jpg",
+          "imgs/MFW/Gameplay2.jpg",
+          "imgs/MFW/Gameplay3.jpg"
+        ],
+        "title": "Magic Fruit World",
+        "genre": "Juegos PC > Plataformas 2.5D > Magic Fruit World",
+        "date": "Septiembre de 2025 — Diciembre de 2026",
+        "description": "Magic Fruit World es un videojuego de plataformas en 2.5D para computadoras y móviles, desarrollado por Zelcar Games, empresa en la que trabajé desde septiembre de 2025 hasta diciembre de 2026. Mis tareas estuvieron enfocadas principalmente en el desarrollo de las interfaces, trabajando en conjunto con el equipo de UI/UX, la gestión de datos y la configuración del juego, entre otras.\n\nMagic Fruit World ya se encuentra disponible tanto en Steam como en el App Store, ¡y es gratuito!"
+      },
+      "project12": {
+        "folder": "INST",
+        "title": "In Stitches!",
+        "portrait": true,
+        "date": "Diciembre de 2026",
+        "tags": [
+          "Unity",
+          "Puzzle",
+          "Merge",
+          "Mobile"
+        ],
+        "images": [
+          "vds/INST/video.mp4",
+          "imgs/INST/Main.png",
+          "imgs/INST/FirstLevel.png",
+          "imgs/INST/Level.png",
+          "imgs/INST/Map.png",
+          "imgs/INST/Win.png"
+        ],
+        "genre": "Juegos móviles > Puzzles > In Stitches!",
+        "summary": "Un prototipo de puzzles y fusión de botones, desarrollado en Unity en unas 19 horas a lo largo de cuatro días.",
+        "description": "In Stitches! es un prototipo de videojuego desarrollado enteramente por mí: desde el concepto, la idea y el arte hasta el diseño de niveles, la progresión, las mecánicas y el desarrollo del producto en Unity. Lo hice como parte de un desafío dentro de Zelcar Games que consistía en hacer un juego en dos semanas. In Stitches! llevó aproximadamente 19 horas de desarrollo en total, distribuidas a lo largo de cuatro días.\n\nSe trata de un juego de puzzles donde la mecánica principal consiste en fusionar botones del mismo color y tier, representado por el número que aparece debajo de cada botón. Al completar los niveles, se desbloquean prendas para la colección."
+      },
+      "project13": {
+        "folder": "PUENTE",
+        "title": "Puente Tower",
+        "portrait": true,
+        "date": "Octubre de 2026",
+        "tags": [
+          "Stacker",
+          "3D",
+          "Mobile"
+        ],
+        "images": [
+          "vds/PUENTE/video.mp4",
+          "imgs/PUENTE/Main.png",
+          "imgs/PUENTE/Game1.png",
+          "imgs/PUENTE/Win.png",
+          "imgs/PUENTE/Fail.png"
+        ],
+        "genre": "Juegos móviles > Stacker 3D > Puente Tower",
+        "summary": "Un stacker 3D creado para el stand de una expo, en colaboración con mis amigos de Leak Studio.",
+        "description": "Puente Tower es un juego que nació de una manera un poco diferente: una empresa de desarrollos inmobiliarios necesitaba un juego corto, sencillo y atractivo para el stand de una expo. Este proyecto lo desarrollamos en conjunto con mis amigos de Leak Studio, un estudio de diseño gráfico que se acercó a mí para llevarlo a cabo. Ellos se encargaron de la parte visual, mientras que yo me encargué de la idea del juego, las mecánicas y, lógicamente, el desarrollo del videojuego.\n\nEl primer paso fue ofrecerle al cliente una serie de ideas con diferentes mecánicas, simples pero atractivas para este tipo de juegos. Una vez que decidieron ir por un stacker 3D limitado, nos pusimos manos a la obra.\n\nEl juego fue un éxito en la expo, con cientos de usuarios que disfrutaron de la experiencia. ¡Y si ganaban, se llevaban un premio!"
       }
     },
     "animation_projects": {
@@ -236,7 +301,7 @@
       "all": "Ver todos",
       "placeholder": "Más detalles del proyecto, próximamente.",
       "soon": "Próximamente",
-      "note": "Puente, In Stitches y KICKBACK!: imágenes y descripciones provisionales.",
+      "note": "KICKBACK!: imágenes y descripción provisionales.",
       "share": "Compartir lo que sé",
       "course1": "Animación 3D",
       "course1Description": "Cátedra de la Licenciatura en Producción de Videojuegos y Entretenimiento Digital.",
@@ -245,7 +310,8 @@
       "course2Description": "Formación en Blender para quienes dan sus primeros pasos en el mundo 3D.",
       "pcIntro": "Videojuegos y experiencias interactivas: programación, mundos y mecánicas que invitan a jugar.",
       "animationIntro": "Personajes en movimiento, historias y expresión. Una selección de mi trabajo en animación 3D.",
-      "teachingIntro": "Compartir herramientas, acompañar procesos y transformar ideas en nuevas habilidades para el mundo 3D."
+      "teachingIntro": "Compartir herramientas, acompañar procesos y transformar ideas en nuevas habilidades para el mundo 3D.",
+      "soonTag": "#Próximamente"
     }
   },
   "en": {
@@ -261,7 +327,7 @@
     "about": {
       "title": "About me",
       "name": "Agustina Vinciguerra",
-      "description": "My name is Agustina Vinciguerra, I'm a game developer and 3D animator who loves mixing technical precision with artistic expression to create immersive, interactive and engaging experiences. With a background in programming, animation, and emerging media, I'm passionate about exploring the intersection of storytelling and technology, always driven by a strong interest in education and collaboration.\nMy work ranges from teaching introductory 3D animation at Universidad Tecnológica Nacional in Buenos Aires to developing video games for a variety of clients. Over the last year, I had the chance to work at St. John's University in New York City, where I researched & implemented AR technologies for mobile devices. I'm always eager to learn, experiment, and push my own boundaries with every project I take on.",
+      "description": "My name is Agustina Vinciguerra, I'm a game developer and 3D animator who loves mixing technical precision with artistic expression to create immersive, interactive and engaging experiences. With a background in programming, animation, and emerging media, I'm passionate about exploring the intersection of storytelling and technology, always driven by a strong interest in education and collaboration.\nMy work ranges from teaching introductory 3D animation at Universidad Tecnológica Nacional in Buenos Aires to developing video games for a variety of clients. One experience I especially like to highlight is my work at St. John's University in New York City between 2024 and 2025, where I researched and implemented AR technologies for mobile devices. I'm always eager to learn, experiment, and push my own boundaries with every project I take on.",
       "skills": "Skills",
       "tags": [
         "Unity",
@@ -435,6 +501,71 @@
         "date": "Mid-2025",
         "summary": "An endless cat stacker for iOS and Android, made to learn more about mobile development.",
         "description": "Catastrophe is an endless stacker for mobile, both iOS and Android, that I made in mid-2025 to learn a bit more about mobile development.\n\nIt’s an idea I developed entirely on my own, with simple visuals and mechanics. I put this game together to get hands-on experience integrating an external database —Firebase, in this case— to manage user data, adding in-game ads and working on optimization. And, above all, it was my first experience working with Apple devices."
+      },
+      "project11": {
+        "folder": "MFW",
+        "tags": [
+          "UnrealEngine",
+          "Platformer",
+          "2.5D",
+          "PC",
+          "Mobile"
+        ],
+        "images": [
+          "vds/MFW/video.mp4",
+          "imgs/MFW/MainMenu.jpg",
+          "imgs/MFW/Gameplay.jpg",
+          "imgs/MFW/Gameplay2.jpg",
+          "imgs/MFW/Gameplay3.jpg"
+        ],
+        "title": "Magic Fruit World",
+        "genre": "PC Games > 2.5D Platformer > Magic Fruit World",
+        "date": "September 2025 — December 2026",
+        "description": "Magic Fruit World is a 2.5D platformer for computers and mobile devices, developed by Zelcar Games, where I worked from September 2025 to December 2026. My tasks focused mainly on developing interfaces alongside the UI/UX team, data management and game configuration, among other things.\n\nMagic Fruit World is already available on both Steam and the App Store, and it’s free!"
+      },
+      "project12": {
+        "folder": "INST",
+        "title": "In Stitches!",
+        "portrait": true,
+        "date": "December 2026",
+        "tags": [
+          "Unity",
+          "Puzzle",
+          "Merge",
+          "Mobile"
+        ],
+        "images": [
+          "vds/INST/video.mp4",
+          "imgs/INST/Main.png",
+          "imgs/INST/FirstLevel.png",
+          "imgs/INST/Level.png",
+          "imgs/INST/Map.png",
+          "imgs/INST/Win.png"
+        ],
+        "genre": "Mobile games > Puzzles > In Stitches!",
+        "summary": "A button-merging puzzle prototype, developed in Unity in around 19 hours over four days.",
+        "description": "In Stitches! is a game prototype I developed entirely on my own: from the concept, idea and art to the level design, progression, mechanics and development in Unity. I made it as part of a challenge at Zelcar Games to make a game in two weeks. In Stitches! took around 19 hours of development in total, spread over four days.\n\nIt’s a puzzle game where the main mechanic is merging buttons of the same color and tier, represented by the number below each button. Completing levels unlocks garments for your collection."
+      },
+      "project13": {
+        "folder": "PUENTE",
+        "title": "Puente Tower",
+        "portrait": true,
+        "date": "October 2026",
+        "tags": [
+          "Stacker",
+          "3D",
+          "Mobile"
+        ],
+        "images": [
+          "vds/PUENTE/video.mp4",
+          "imgs/PUENTE/Main.png",
+          "imgs/PUENTE/Game1.png",
+          "imgs/PUENTE/Win.png",
+          "imgs/PUENTE/Fail.png"
+        ],
+        "genre": "Mobile games > 3D Stacker > Puente Tower",
+        "summary": "A 3D stacker created for an expo booth, in collaboration with my friends at Leak Studio.",
+        "description": "Puente Tower is a game that came about a little differently: a real estate development company needed a short, simple and engaging game for an expo booth. I developed this project alongside my friends at Leak Studio, a graphic design studio that reached out to me to bring it to life. They handled the visuals, while I took care of the game idea, the mechanics and, of course, the game development.\n\nThe first step was to offer the client a range of ideas with different mechanics, simple but engaging for this kind of game. Once they decided on a 3D stacker with a set limit, we got to work.\n\nThe game was a hit at the expo, with hundreds of visitors enjoying the experience. And if they won, they got a prize!"
       }
     },
     "animation_projects": {
@@ -485,7 +616,7 @@
       "all": "View all",
       "placeholder": "More project details coming soon.",
       "soon": "Coming soon",
-      "note": "Puente, In Stitches and KICKBACK!: temporary artwork and descriptions.",
+      "note": "KICKBACK!: temporary artwork and description.",
       "share": "Sharing what I know",
       "course1": "3D Animation",
       "course1Description": "Course in the Bachelor’s Degree in Video Game Production and Digital Entertainment.",
@@ -494,7 +625,8 @@
       "course2Description": "Introducing Blender to people taking their first steps in 3D.",
       "pcIntro": "Video games and interactive experiences: code, worlds and mechanics that invite you to play.",
       "animationIntro": "Characters in motion, stories and expression. A selection of my work in 3D animation.",
-      "teachingIntro": "Sharing tools, supporting creative journeys and turning ideas into new skills for the world of 3D."
+      "teachingIntro": "Sharing tools, supporting creative journeys and turning ideas into new skills for the world of 3D.",
+      "soonTag": "#ComingSoon"
     }
   }
 }

@@ -43,34 +43,39 @@
             <p data-translate="visual.intro">Creo experiencias interactivas que combinan tecnología, narrativa y expresión artística.</p>
             <div class="hero-actions"><a class="button primary" href="#proyectos"><span data-translate="visual.view">Ver proyectos</span> ↗</a><a class="button outline" href="#sobre-mi" data-translate="nav.about">Sobre mí</a></div>
         </div>
-        <div class="hero-art"><div class="burst" aria-hidden="true"></div><img src="imgs/character.png" alt="Ilustración de Agustina con campera violeta y anteojos de sol" fetchpriority="high"></div>
+        <div class="hero-art"><div class="burst" aria-hidden="true"></div><img hidden src="imgs/character.png" alt="Ilustración de Agustina con campera violeta y anteojos de sol" fetchpriority="high"></div>
         <nav class="category-bar" role="tablist" aria-label="Áreas del portfolio">
-<button type="button" class="selected" id="tab-pc" role="tab" aria-controls="panel-pc" aria-selected="true" data-category="pc"><span aria-hidden="true">♧</span><span data-translate="visual.games">Juegos PC</span></button>
-<button type="button" id="tab-mobile" role="tab" aria-controls="panel-mobile" aria-selected="false" tabindex="-1" data-category="mobile"><span aria-hidden="true">▯</span><span data-translate="visual.mobile">Juegos móviles</span></button>
-<button type="button" id="tab-animation" role="tab" aria-controls="panel-animation" aria-selected="false" tabindex="-1" data-category="animation"><span aria-hidden="true">◇</span><span data-translate="visual.animation">Animación 3D</span></button>
-<button type="button" id="tab-teaching" role="tab" aria-controls="panel-teaching" aria-selected="false" tabindex="-1" data-category="teaching"><span aria-hidden="true">♧</span><span data-translate="visual.teaching">Docencia</span></button>
+<button type="button" class="selected" id="tab-pc" role="tab" aria-controls="panel-pc" aria-selected="true" data-category="pc"><span data-translate="visual.games">Juegos PC</span></button>
+<button type="button" id="tab-mobile" role="tab" aria-controls="panel-mobile" aria-selected="false" tabindex="-1" data-category="mobile"><span data-translate="visual.mobile">Juegos móviles</span></button>
+<button type="button" id="tab-animation" role="tab" aria-controls="panel-animation" aria-selected="false" tabindex="-1" data-category="animation"><span data-translate="visual.animation">Animación 3D</span></button>
+<button type="button" id="tab-teaching" role="tab" aria-controls="panel-teaching" aria-selected="false" tabindex="-1" data-category="teaching"><span data-translate="visual.teaching">Docencia</span></button>
 </nav>
     </section>
     
 <section class="portfolio-panel" id="proyectos" aria-label="Proyectos y docencia">
 <div class="category-content" id="panel-mobile" role="tabpanel" aria-labelledby="tab-mobile" hidden><section class="mobile-projects" id="moviles" aria-labelledby="mobile-title">
-        <div class="section-heading"><span class="phone-icon" aria-hidden="true"></span><div><h2 id="mobile-title" data-translate="visual.mobile">Juegos móviles</h2><p data-translate="visual.mobileIntro">Proyectos diseñados y desarrollados para dispositivos móviles, desde juegos casuales hasta experiencias interactivas.</p></div></div>
+        <div class="section-heading"><div><h2 id="mobile-title" data-translate="visual.mobile">Juegos móviles</h2><p data-translate="visual.mobileIntro">Proyectos diseñados y desarrollados para dispositivos móviles, desde juegos casuales hasta experiencias interactivas.</p></div></div>
         <div class="project-carousel"><div class="mobile-track" id="mobile-track">
-        <button type="button" class="mobile-card gatastrofe-card" onclick="openGameProject('project10')"><img class="gatastrofe-icon" src="imgs/GAT/logo.png" alt="" loading="lazy"><span class="card-copy"><span class="mobile-game-title" data-translate="game_projects.project10.title">Gatastrofe</span><span class="mobile-game-summary" data-translate="game_projects.project10.summary">Un endless stacker de gatos para iOS y Android, hecho para aprender más sobre desarrollo móvil.</span><span class="card-tags"><span>iOS</span><span>Android</span><span>Firebase</span></span></span></button><article class="mobile-card"><div class="project-art bridge" aria-hidden="true"><span>橋</span></div><div class="card-copy"><h3>Puente</h3><p data-translate="visual.placeholder">Más detalles del proyecto, próximamente.</p><div class="card-tags"><span>AR</span><span data-translate="visual.soon">Próximamente</span></div></div></article><article class="mobile-card"><div class="project-art stitches" aria-hidden="true"><span>✕</span></div><div class="card-copy"><h3>In Stitches</h3><p data-translate="visual.placeholder">Más detalles del proyecto, próximamente.</p><div class="card-tags"><span>Puzzle</span><span data-translate="visual.soon">Próximamente</span></div></div></article><article class="mobile-card"><div class="project-art kick" aria-hidden="true"><span>ϟ</span></div><div class="card-copy"><h3>KICKBACK!</h3><p data-translate="visual.placeholder">Más detalles del proyecto, próximamente.</p><div class="card-tags"><span>Party</span><span data-translate="visual.soon">Próximamente</span></div></div></article>
-        <button type="button" class="game" onclick="openGameProject('project5')">
-                        <img src="imgs/MEMO/logo.png" alt="Proyecto 5">
+<article class="mobile-card" hidden><div class="project-art kick" aria-hidden="true"><span>ϟ</span></div><div class="card-copy"><h3>KICKBACK!</h3><div class="card-tags"><span>#Party</span><span data-translate="visual.soonTag">#Próximamente</span></div></div></article>
+<button type="button" class="mobile-card mobile-project-card" onclick="openGameProject('project12')"><span class="mobile-icon-frame" aria-hidden="true"><img class="mobile-project-icon" src="imgs/INST/icon.png" alt="" loading="lazy"></span><span class="card-copy"><span class="mobile-game-title" data-translate="game_projects.project12.title">In Stitches!</span><span class="card-tags"><span>#Unity</span><span>#Puzzle</span><span>#Merge</span></span></span></button>
+<button type="button" class="mobile-card mobile-project-card puente-card" onclick="openGameProject('project13')"><span class="mobile-icon-frame" aria-hidden="true"><img class="mobile-project-icon" src="imgs/PUENTE/logo.png" alt="" loading="lazy"></span><span class="card-copy"><span class="mobile-game-title" data-translate="game_projects.project13.title">Puente Tower</span><span class="card-tags"><span>#Stacker</span><span>#3D</span><span>#Mobile</span></span></span></button>
+<button type="button" class="mobile-card mobile-project-card" onclick="openGameProject('project10')"><span class="mobile-icon-frame" aria-hidden="true"><img class="mobile-project-icon" src="imgs/GAT/logo.png" alt="" loading="lazy"></span><span class="card-copy"><span class="mobile-game-title" data-translate="game_projects.project10.title">Gatastrofe</span><span class="card-tags"><span>#iOS</span><span>#Android</span><span>#Firebase</span></span></span></button>
+<button type="button" class="game" onclick="openGameProject('project5')">
+                        <span class="mobile-icon-frame" aria-hidden="true"><img src="imgs/MEMO/logo.png" alt="Proyecto 5"></span>
                         <span class="pc-card-copy"><span class="pc-card-title" data-translate="game_projects.project5.title"></span><span class="pc-tags" data-translate="game_projects.project5.tags"></span></span>
                     </button>
 <button type="button" class="game" onclick="openGameProject('project3')">
-                        <img src="imgs/RAT/logo.png" alt="Proyecto 3">
+                        <span class="mobile-icon-frame" aria-hidden="true"><img src="imgs/RAT/logo.png" alt="Proyecto 3"></span>
                         <span class="pc-card-copy"><span class="pc-card-title" data-translate="game_projects.project3.title"></span><span class="pc-tags" data-translate="game_projects.project3.tags"></span></span>
-                    </button></div></div>
-        <p class="project-note" data-translate="visual.note">Vista previa · Imágenes y descripciones provisionales</p>
+                    </button>
+</div></div>
+        <p class="project-note" data-translate="visual.note" hidden>Vista previa · Imágenes y descripciones provisionales</p>
     </section></div>
 <div class="category-content" id="panel-pc" role="tabpanel" aria-labelledby="tab-pc"><div class="game-projects-container" id="juegos">
             <h2 id="pc-title" data-translate="visual.games">Juegos PC</h2><p class="category-description" data-translate="visual.pcIntro">Videojuegos y experiencias interactivas: programación, mundos y mecánicas que invitan a jugar.</p>
             <div>
                 <section class="game-projects" id="gameProjectsSlider">
+<button type="button" class="game mfw-card" onclick="openGameProject('project11')"><img src="imgs/MFW/icon-512.png" alt="" loading="lazy"><span class="pc-card-copy"><span class="pc-card-title" data-translate="game_projects.project11.title">Magic Fruit World</span><span class="pc-tags" data-translate="game_projects.project11.tags"></span></span></button>
                     <!-- PROYECTOS NUEVOS AGREGAR ARRIBA -->
                     <button type="button" class="game" onclick="openGameProject('project9')">
                         <img src="imgs/DTCTV/logo.png" alt="Proyecto 9">
